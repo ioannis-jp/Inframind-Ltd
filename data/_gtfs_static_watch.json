@@ -80,71 +80,6 @@
   }
  },
  "days": {
-  "2026-11-09": {
-   "2": {
-    "probes": 24,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T07:30:29+00:00",
-    "old_feed_version": "ΟΣΥΠΑ20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T07:50:32+00:00",
-    "feed_version": "ΟΣΥΠΑ20261109053112"
-   },
-   "4": {
-    "probes": 19,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T05:35:38+00:00",
-    "old_feed_version": "ΟΣΕΑ20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T06:00:33+00:00",
-    "feed_version": "ΟΣΕΑ20261109053112"
-   },
-   "5": {
-    "probes": 19,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T05:35:38+00:00",
-    "old_feed_version": "INTERCITY20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T06:00:33+00:00",
-    "feed_version": "INTERCITY20261109053112"
-   },
-   "6": {
-    "probes": 24,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T07:30:29+00:00",
-    "old_feed_version": "ΕΜΕΛ20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T07:50:32+00:00",
-    "feed_version": "ΕΜΕΛ20261109053112"
-   },
-   "9": {
-    "probes": 19,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T05:35:38+00:00",
-    "old_feed_version": "NPT20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T06:00:33+00:00",
-    "feed_version": "NPT20261109053112"
-   },
-   "10": {
-    "probes": 19,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T05:35:38+00:00",
-    "old_feed_version": "LPT20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T06:00:33+00:00",
-    "feed_version": "LPT20261109053112"
-   },
-   "11": {
-    "probes": 19,
-    "first_probe_utc": "2026-11-08T23:00:31+00:00",
-    "last_old_utc": "2026-11-09T05:35:38+00:00",
-    "old_feed_version": "PAME_EXPRESS20261108053122",
-    "last_result": "new build",
-    "new_seen_utc": "2026-11-09T06:00:33+00:00",
-    "feed_version": "PAME_EXPRESS20261109053112"
-   }
-  },
   "2026-11-10": {
    "2": {
     "probes": 14,
@@ -1429,6 +1364,13 @@
     "last_old_utc": "2026-11-29T05:51:03+00:00",
     "old_feed_version": "PAME_EXPRESS20261129051936",
     "last_result": "new build"
+   }
+  },
+  "2026-11-30": {
+   "11": {
+    "probes": 0,
+    "feed_version": "PAME_EXPRESS20261129051936",
+    "held_before_probe": true
    }
   }
  },
@@ -9071,5 +9013,5 @@
   }
  ],
  "note": "Every probe of the MOTION open-data portal for the daily GTFS static bundles. days[YYYY-MM-DD][agency].new_seen_utc = first probe that found that day's build; last_old_utc = last probe that still found the previous build. The build appeared between the two (UTC).",
- "updated_utc": "2026-11-29T07:46:10.996876+00:00"
+ "updated_utc": "2026-11-29T21:00:27.304212+00:00"
 }
