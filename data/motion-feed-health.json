@@ -3,80 +3,80 @@
  "$producer": "INFRAMIND LTD · daily_analytics.py",
  "$contact": "ipanagiotidis@me.com",
  "history_note": "History reset 2026-08-24. Pre-fix data (GTFS static frozen 2026-06-02..2026-08-07, planned figures understated) archived in data/archive/pre-fix/. Not comparable with v2.0 entries.",
- "generated_at": "2026-11-30T00:28:02.810164+00:00",
+ "generated_at": "2026-11-30T09:58:13.255330+00:00",
  "report_date": "2026-11-30",
  "feed_source": "http://20.19.98.194:8328/Api/api/gtfs-realtime",
  "feed_health": {
   "reachable": true,
-  "probe_count_today": 43,
-  "last_probe_utc": "2026-11-30T00:25:34.334285+00:00",
-  "unique_trips_today": 137,
-  "unique_vehicles_today": 65,
-  "unique_routes_today": 54
+  "probe_count_today": 72,
+  "last_probe_utc": "2026-11-30T09:55:38.451323+00:00",
+  "unique_trips_today": 2520,
+  "unique_vehicles_today": 474,
+  "unique_routes_today": 517
  },
  "coverage": {
   "stops_in_static_catalog": 5326,
-  "stops_with_live_updates": 758,
-  "stops_idle_or_off_service": 4568,
+  "stops_with_live_updates": 5199,
+  "stops_idle_or_off_service": 127,
   "stops_orphan_in_feed_not_in_catalog": 0,
-  "coverage_pct": 14.2
+  "coverage_pct": 97.6
  },
  "per_agency": {
   "2": {
    "agency_name": "ΟΣΥΠΑ",
    "region": "Πάφος",
    "stops_total": 889,
-   "stops_live": 244,
-   "stops_idle": 645,
-   "coverage_pct": 27.4
+   "stops_live": 876,
+   "stops_idle": 13,
+   "coverage_pct": 98.5
   },
   "4": {
    "agency_name": "ΟΣΕΑ",
    "region": "Αμμόχωστος",
    "stops_total": 446,
-   "stops_live": 317,
-   "stops_idle": 129,
-   "coverage_pct": 71.1
+   "stops_live": 443,
+   "stops_idle": 3,
+   "coverage_pct": 99.3
   },
   "5": {
    "agency_name": "INTERCITY",
    "region": "Διαπεριφερειακά",
    "stops_total": 123,
-   "stops_live": 68,
-   "stops_idle": 55,
-   "coverage_pct": 55.3
+   "stops_live": 123,
+   "stops_idle": 0,
+   "coverage_pct": 100.0
   },
   "6": {
    "agency_name": "ΕΜΕΛ",
    "region": "Λεμεσός",
    "stops_total": 1401,
-   "stops_live": 84,
-   "stops_idle": 1317,
-   "coverage_pct": 6.0
+   "stops_live": 1343,
+   "stops_idle": 58,
+   "coverage_pct": 95.9
   },
   "9": {
    "agency_name": "NPT",
    "region": "Λευκωσία",
    "stops_total": 1778,
-   "stops_live": 43,
-   "stops_idle": 1735,
-   "coverage_pct": 2.4
+   "stops_live": 1769,
+   "stops_idle": 9,
+   "coverage_pct": 99.5
   },
   "10": {
    "agency_name": "LPT",
    "region": "Λάρνακα",
    "stops_total": 1040,
-   "stops_live": 124,
-   "stops_idle": 916,
-   "coverage_pct": 11.9
+   "stops_live": 996,
+   "stops_idle": 44,
+   "coverage_pct": 95.8
   },
   "11": {
    "agency_name": "PAME EXPRESS",
    "region": "Express",
    "stops_total": 23,
-   "stops_live": 4,
-   "stops_idle": 19,
-   "coverage_pct": 17.4
+   "stops_live": 23,
+   "stops_idle": 0,
+   "coverage_pct": 100.0
   }
  },
  "anomalies": {
