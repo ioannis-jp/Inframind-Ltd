@@ -4,7 +4,7 @@
   "2": {
    "local_feed_version": "ΟΣΥΠΑ20261130051836",
    "local_feed_date": "20261130",
-   "last_probe_utc": "2026-12-01T03:40:26+00:00",
+   "last_probe_utc": "2026-12-01T04:00:32+00:00",
    "strong_validators": false,
    "last_get_utc": "2026-12-01T03:40:26+00:00",
    "validators": {
@@ -1367,11 +1367,11 @@
   },
   "2026-12-01": {
    "2": {
-    "probes": 13,
+    "probes": 14,
     "first_probe_utc": "2026-11-30T23:00:28+00:00",
-    "last_old_utc": "2026-12-01T03:40:26+00:00",
+    "last_old_utc": "2026-12-01T04:00:32+00:00",
     "old_feed_version": "ΟΣΥΠΑ20261130051836",
-    "last_result": "same build"
+    "last_result": "unchanged (head)"
    },
    "4": {
     "probes": 13,
@@ -1430,16 +1430,6 @@
   }
  },
  "log": [
-  {
-   "ts_utc": "2026-11-26T00:50:13+00:00",
-   "ag": "9",
-   "local_feed_version": "NPT20261125051714",
-   "head_status": 200,
-   "head": {
-    "length": "4153152"
-   },
-   "result": "unchanged (head)"
-  },
   {
    "ts_utc": "2026-11-26T00:50:13+00:00",
    "ag": "10",
@@ -9074,8 +9064,18 @@
     "length": "18145"
    },
    "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-01T04:00:32+00:00",
+   "ag": "2",
+   "local_feed_version": "ΟΣΥΠΑ20261130051836",
+   "head_status": 200,
+   "head": {
+    "length": "1129224"
+   },
+   "result": "unchanged (head)"
   }
  ],
  "note": "Every probe of the MOTION open-data portal for the daily GTFS static bundles. days[YYYY-MM-DD][agency].new_seen_utc = first probe that found that day's build; last_old_utc = last probe that still found the previous build. The build appeared between the two (UTC).",
- "updated_utc": "2026-12-01T03:40:39.253233+00:00"
+ "updated_utc": "2026-12-01T04:00:33.029782+00:00"
 }
