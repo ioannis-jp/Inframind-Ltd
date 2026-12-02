@@ -3,40 +3,40 @@
  "$producer": "INFRAMIND LTD · daily_analytics.py",
  "$contact": "ipanagiotidis@me.com",
  "history_note": "History reset 2026-08-24. Pre-fix data (GTFS static frozen 2026-06-02..2026-08-07, planned figures understated) archived in data/archive/pre-fix/. Not comparable with v2.0 entries.",
- "generated_at": "2026-12-01T16:16:19.321676+00:00",
- "report_date": "2026-12-01",
+ "generated_at": "2026-12-02T13:58:08.419766+00:00",
+ "report_date": "2026-12-02",
  "feed_source": "http://20.19.98.194:8328/Api/api/gtfs-realtime",
  "feed_health": {
   "reachable": true,
   "probe_count_today": 72,
-  "last_probe_utc": "2026-12-01T16:15:41.734713+00:00",
-  "unique_trips_today": 2616,
-  "unique_vehicles_today": 544,
-  "unique_routes_today": 505
+  "last_probe_utc": "2026-12-02T13:55:45.588800+00:00",
+  "unique_trips_today": 2665,
+  "unique_vehicles_today": 550,
+  "unique_routes_today": 519
  },
  "coverage": {
   "stops_in_static_catalog": 5322,
-  "stops_with_live_updates": 5164,
-  "stops_idle_or_off_service": 158,
+  "stops_with_live_updates": 5185,
+  "stops_idle_or_off_service": 137,
   "stops_orphan_in_feed_not_in_catalog": 0,
-  "coverage_pct": 97.0
+  "coverage_pct": 97.4
  },
  "per_agency": {
   "2": {
    "agency_name": "ΟΣΥΠΑ",
    "region": "Πάφος",
    "stops_total": 885,
-   "stops_live": 863,
-   "stops_idle": 22,
-   "coverage_pct": 97.5
+   "stops_live": 868,
+   "stops_idle": 17,
+   "coverage_pct": 98.1
   },
   "4": {
    "agency_name": "ΟΣΕΑ",
    "region": "Αμμόχωστος",
    "stops_total": 446,
-   "stops_live": 428,
-   "stops_idle": 18,
-   "coverage_pct": 96.0
+   "stops_live": 445,
+   "stops_idle": 1,
+   "coverage_pct": 99.8
   },
   "5": {
    "agency_name": "INTERCITY",
@@ -58,8 +58,8 @@
    "agency_name": "NPT",
    "region": "Λευκωσία",
    "stops_total": 1778,
-   "stops_live": 1759,
-   "stops_idle": 19,
+   "stops_live": 1758,
+   "stops_idle": 20,
    "coverage_pct": 98.9
   },
   "10": {
