@@ -1,9 +1,9 @@
 {
  "schema": "v2.0-verification-planned",
  "history_note": "History reset 2026-08-24. Pre-fix data (GTFS static frozen 2026-06-02..2026-08-07, planned figures understated) archived in data/archive/pre-fix/. Not comparable with v2.0 entries.",
- "verified_at_utc": "2026-12-05T18:11:26.031981+00:00",
- "date": "2026-12-05",
- "trips_count": 3902,
+ "verified_at_utc": "2026-12-06T00:16:17.115978+00:00",
+ "date": "2026-12-06",
+ "trips_count": 3425,
  "operators_count": 6,
  "operators_list": [
   "INTERCITY",
@@ -13,14 +13,14 @@
   "ΟΣΕΑ",
   "ΟΣΥΠΑ"
  ],
- "km_raw_haversine": 82023.7,
- "km_corrected_road_estimate": 87765.4,
- "km_published": 87765.4,
+ "km_raw_haversine": 74241.2,
+ "km_corrected_road_estimate": 79438.1,
+ "km_published": 79438.1,
  "haversine_to_road_factor": 1.07,
  "baseline_km_median_last7": 115599.1,
  "baseline_sample_size": 7,
  "issues": [
-  "DELTA_VS_BASELINE>20%:today=82024_baseline=115599"
+  "DELTA_VS_BASELINE>20%:today=74241_baseline=115599"
  ],
  "corrections_applied": [
   "haversine_to_road×1.07"
