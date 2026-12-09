@@ -1,33 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-09T21:26:11.470134+00:00",
-  "cyprus_local_time": "2026-12-10T00:26:11+00:00",
+  "generated_at_utc": "2026-12-09T21:31:15.254132+00:00",
+  "cyprus_local_time": "2026-12-10T00:31:15+00:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 442,
-    "km": 9845.3,
-    "stops": 3970,
-    "operators": 6,
-    "operators_list": [
-      "INTERCITY",
-      "LPT",
-      "NPT",
-      "ΕΜΕΛ",
-      "ΟΣΕΑ",
-      "ΟΣΥΠΑ"
-    ],
-    "routes": 275,
-    "vehicles_estimate": 415,
-    "fleet_capacity": 731,
-    "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 1571,
-    "window_end_cyprus_seconds": 23171
-  },
-  "observed_last_6h": {
-    "trips": 1469,
-    "km": 31454.3,
-    "stops": 4318,
+    "trips": 507,
+    "km": 11173.1,
+    "stops": 4229,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -38,14 +18,35 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 349,
-    "stop_arrivals_last_hour": 541,
-    "stop_arrivals_vehicles_last_hour": 53,
+    "routes": 301,
+    "vehicles_estimate": 464,
+    "fleet_capacity": 731,
+    "source": "GTFS static · MOTION ITS",
+    "window_start_cyprus_seconds": 1875,
+    "window_end_cyprus_seconds": 23475
+  },
+  "observed_last_6h": {
+    "trips": 1436,
+    "km": 30711.1,
+    "stops": 4300,
+    "operators": 7,
+    "operators_list": [
+      "INTERCITY",
+      "LPT",
+      "NPT",
+      "PAME",
+      "ΕΜΕΛ",
+      "ΟΣΕΑ",
+      "ΟΣΥΠΑ"
+    ],
+    "vehicles_in_motion": 345,
+    "stop_arrivals_last_hour": 552,
+    "stop_arrivals_vehicles_last_hour": 51,
     "source": "GTFS-RT · MOTION ITS",
     "probe_count": 74,
-    "first_probe_utc": "2026-12-09T15:31:08.442131+00:00",
-    "last_probe_utc": "2026-12-09T21:26:11.336699+00:00",
-    "km_exact_trips": 1469,
+    "first_probe_utc": "2026-12-09T15:35:55.452894+00:00",
+    "last_probe_utc": "2026-12-09T21:31:15.093711+00:00",
+    "km_exact_trips": 1436,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   }
