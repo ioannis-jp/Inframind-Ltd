@@ -3,32 +3,32 @@
  "$producer": "INFRAMIND LTD · daily_analytics.py",
  "$contact": "ipanagiotidis@me.com",
  "history_note": "History reset 2026-08-24. Pre-fix data (GTFS static frozen 2026-06-02..2026-08-07, planned figures understated) archived in data/archive/pre-fix/. Not comparable with v2.0 entries.",
- "generated_at": "2026-12-17T21:21:25.250995+00:00",
+ "generated_at": "2026-12-18T00:47:20.556096+00:00",
  "report_date": "2026-12-18",
  "feed_source": "http://20.19.98.194:8328/Api/api/gtfs-realtime",
  "feed_health": {
   "reachable": true,
-  "probe_count_today": 5,
-  "last_probe_utc": "2026-12-17T21:20:44.650980+00:00",
-  "unique_trips_today": 110,
-  "unique_vehicles_today": 64,
-  "unique_routes_today": 57
+  "probe_count_today": 47,
+  "last_probe_utc": "2026-12-18T00:45:57.783011+00:00",
+  "unique_trips_today": 130,
+  "unique_vehicles_today": 65,
+  "unique_routes_today": 58
  },
  "coverage": {
   "stops_in_static_catalog": 5333,
-  "stops_with_live_updates": 848,
-  "stops_idle_or_off_service": 4485,
+  "stops_with_live_updates": 858,
+  "stops_idle_or_off_service": 4475,
   "stops_orphan_in_feed_not_in_catalog": 0,
-  "coverage_pct": 15.9
+  "coverage_pct": 16.1
  },
  "per_agency": {
   "2": {
    "agency_name": "ΟΣΥΠΑ",
    "region": "Πάφος",
    "stops_total": 884,
-   "stops_live": 264,
-   "stops_idle": 620,
-   "coverage_pct": 29.9
+   "stops_live": 274,
+   "stops_idle": 610,
+   "coverage_pct": 31.0
   },
   "4": {
    "agency_name": "ΟΣΕΑ",
