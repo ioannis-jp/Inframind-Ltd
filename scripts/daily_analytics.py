@@ -28,7 +28,8 @@ import csv
 import json
 import statistics
 import zipfile
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -64,13 +65,16 @@ AGENCY_META = {
 }
 
 
+CYPRUS_TZ = ZoneInfo("Asia/Nicosia")
+
+
 def now_utc():
     return datetime.now(timezone.utc)
 
 
 def to_cyprus(dt_utc):
-    """EEST approximation (UTC+3), same convention as refresh_motion_data.py."""
-    return dt_utc + timedelta(hours=3)
+    """Cyprus local time, UTC+2 in winter and UTC+3 in summer (tz database)."""
+    return dt_utc.astimezone(CYPRUS_TZ)
 
 
 def cyprus_today():

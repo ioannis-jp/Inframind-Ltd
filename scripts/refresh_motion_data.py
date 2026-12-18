@@ -33,6 +33,7 @@ import zipfile
 import csv
 import statistics
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import requests
@@ -116,13 +117,16 @@ AGENCY_IDS = list(AGENCY_NAMES.keys())
 
 
 # ─── Time helpers ──────────────────────────────────────────────────────────
+CYPRUS_TZ = ZoneInfo("Asia/Nicosia")
+
+
 def now_utc():
     return datetime.now(timezone.utc)
 
 
 def now_cyprus():
-    """Cyprus local time (EEST = UTC+3 in summer; approximation for date label)."""
-    return now_utc() + timedelta(hours=3)
+    """Cyprus local time, UTC+2 in winter and UTC+3 in summer (tz database)."""
+    return now_utc().astimezone(CYPRUS_TZ)
 
 
 def cyprus_seconds_since_midnight():

@@ -3431,6 +3431,71 @@
   </div>
 </section>
 
+<!-- ASK · Τεχνοφιλία στην καθημερινότητα. Συνέχεια του #tech-in-practice: ίδιο φόντο, ίδιο πλάτος, ίδια γράμματα. Αυτόνομη ενότητα, δεν αγγίζει τίποτε άλλο.
+     Οι πόλεις έρχονται από το ask.inframind.eu/poleis.json: όταν ανοίγει νέα πόλη εκεί, φαίνεται και εδώ χωρίς αλλαγή στη σελίδα. -->
+<section id="ask" aria-labelledby="ask-h">
+<style>
+#ask{background:var(--light-grey,#f5f5f5);padding:0 8vw 130px;margin:0;max-width:none;position:relative}
+#ask::before{content:"";position:absolute;top:0;right:0;width:280px;height:46%;background:linear-gradient(180deg,rgba(10,10,10,.025) 0%,transparent 100%);pointer-events:none}
+#ask .ak-in{position:relative;max-width:1100px;margin:0 auto;padding-top:84px;border-top:1px solid rgba(10,10,10,.1);font-family:Inter,sans-serif;color:#1a1a1a}
+#ask .tip-eyebrow{margin-bottom:30px}#ask .ak-dot{width:8px;height:8px;border-radius:50%;background:#0E7C7B;flex:none}
+#ask .ak-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:26px 64px;align-items:start}
+#ask .ak-h{font-size:clamp(31px,3vw,44px);line-height:1.16;margin:0}
+#ask .ak-p{margin:6px 0 0;font-size:18px;line-height:1.7;color:#0a0a0a}
+#ask .ak-p+.ak-p{margin-top:16px;font-size:16px;line-height:1.75;color:rgba(10,10,10,.7)}
+#ask form{margin:48px 0 0;padding:clamp(28px,3.4vw,42px) clamp(22px,4.6vw,60px);background:linear-gradient(135deg,#0a0a0a 0%,#161617 100%);border-radius:2px}
+#ask label{display:block;margin:0;font-size:10px;font-weight:600;letter-spacing:2.5px;line-height:16px;color:#b4b8ba;text-transform:uppercase}
+#ask .ak-r{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px 28px;margin-top:12px}
+#ask input{flex:999 1 380px;min-width:0;min-height:58px;box-sizing:border-box;padding:0 0 6px;margin:0;background:transparent;border:0;border-bottom:1px solid #6a6e70;border-radius:0;color:#fff;font:600 clamp(20px,2.5vw,34px)/1.2 Inter,sans-serif;letter-spacing:-.025em;text-shadow:0 0 34px rgba(220,235,245,.32)}
+#ask input::placeholder{color:#f4f6f8;opacity:1}
+#ask button{min-height:48px;padding:0 24px;background:none;border:1px solid #8a8f91;border-radius:5px;color:#fff;font:600 13px Inter,sans-serif;letter-spacing:1.6px;text-transform:uppercase;cursor:pointer}
+#ask .ak-bs{display:flex;gap:12px}#ask .ak-m{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#0E7C7B;border-color:#0E7C7B}#ask .ak-m[hidden]{display:none}
+#ask button:hover{background:#fff;color:#0a0a0a}
+#ask :focus-visible{outline:2px solid #0E7C7B;outline-offset:4px}#ask form :focus-visible{outline-color:#5fc9c1}
+#ask .ak-c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;margin:40px 0 0;padding:0;list-style:none}
+#ask .ak-c a{display:flex;align-items:center;gap:16px;min-height:64px;color:#0a0a0a;text-decoration:none}
+#ask .ak-c img{width:64px;height:64px;flex:none;object-fit:cover;border-radius:2px;filter:grayscale(1) contrast(1.05);transition:filter .5s}#ask .ak-c a:hover img{filter:none}
+#ask .ak-c b{display:block;font-size:17px;line-height:23px;font-weight:600;letter-spacing:-.2px}#ask .ak-c a:hover b{color:#0E7C7B}
+#ask .ak-c time{display:block;font-size:13px;line-height:19px;color:#6b6b6b;font-variant-numeric:tabular-nums}
+#ask .ak-f{margin:36px 0 0;padding-top:24px;border-top:1px solid rgba(10,10,10,.08);max-width:820px;font-size:13px;line-height:1.7;letter-spacing:.02em;color:#6b6b6b}#ask .ak-f a{color:inherit}
+@media(max-width:1000px){#ask .ak-c{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){#ask .ak-top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:780px){#ask{padding:0 7vw 84px}#ask .ak-in{padding-top:60px}}
+@media(max-width:480px){#ask .ak-bs{width:100%}#ask .ak-bs button{flex:1;padding:0 10px}}
+@media(max-width:640px){#ask .ak-c{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}#ask .ak-c a{gap:11px}#ask .ak-c img{width:52px;height:52px}#ask .ak-c b{font-size:15px;line-height:20px}#ask .ak-c time{font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){#ask .ak-c img{transition:none}}
+</style>
+<div class="ak-in">
+<p class="tip-eyebrow reveal" style="opacity:1;transform:none"><span class="ak-dot" aria-hidden="true"></span><span data-ak="l"></span></p>
+<div class="ak-top"><h2 class="tip-title ak-h" id="ask-h" style="opacity:1;transform:none"><span data-ak="h1"></span><br><span class="tip-title-light" data-ak="h2"></span></h2>
+<div><p class="ak-p" data-ak="p1"></p><p class="ak-p" data-ak="p2"></p></div></div>
+<form><label for="ask-q" data-ak="b"></label>
+<div class="ak-r"><input id="ask-q" type="text" autocomplete="off" maxlength="200" enterkeyhint="search"><div class="ak-bs"><button type="button" class="ak-m" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg><span data-ak="m"></span></button><button type="submit" data-ak="g"></button></div></div></form>
+<ul class="ak-c"></ul>
+<p class="ak-f"><span data-ak="f"></span> <a href="https://ask.inframind.eu/taxidi" data-ak="fl"></a></p>
+</div>
+<script>
+(function(){
+var A='https://ask.inframind.eu';
+var T={el:{l:'Τεχνοφιλία στην καθημερινότητα · ASK',h1:'Τα δεδομένα υπάρχουν.',h2:'Τώρα απαντούν.',p1:'Η διεθνής εμπειρία και η τεχνογνωσία μας φέρνουν σήμερα τα ανοιχτά δεδομένα στους πολίτες. Για να τα αξιοποιούν, όχι μόνο να υπάρχουν.',p2:'Ένας αριθμός αποκτά αξία όταν απαντά σε κάποιον που περιμένει στη στάση. Γράψτε ή απλά πείτε τι θέλετε. Η απάντηση λέει πάντα από πού έρχεται.',b:'Κύπρος · γράψτε ή μιλήστε',g:'Ρωτήστε',m:'Μιλήστε',a:'Ακούω…',f:'Μόνο από ανοιχτά δεδομένα. Ανεξάρτητη σελίδα της Inframind, όχι υπηρεσία των εταιρειών μεταφορών ή του κράτους.',fl:'Πηγές, φωτογράφοι και άδειες',ph:['Πότε έρχεται το λεωφορείο;','Πώς πάω στο αεροδρόμιο;','Έχει κίνηση στη Λεμεσό;','Είναι κλειστός ο δρόμος;','Πού φορτίζω το αυτοκίνητο;','Πότε φεύγει το τελευταίο 30;']},
+en:{l:'Technophilia in everyday life · ASK',h1:'The data exists.',h2:'Now it answers.',p1:'Our international experience and know-how bring open data to citizens today. So that they use it, not just so that it exists.',p2:'A number gains value when it answers someone waiting at a stop. Type or simply say what you need. The answer always says where it comes from.',b:'Cyprus · type or speak',g:'Ask',m:'Speak',a:'Listening…',f:'Open data only. An independent page by Inframind, not a service of the transport companies or the state.',fl:'Sources, photographers and licences',ph:['When is the bus coming?','How do I get to the airport?','Is there traffic in Limassol?','Is the road closed?','Where can I charge the car?','Last bus on line 30?']}};
+var P=[['','cyprus','Asia/Nicosia','Κύπρος','Cyprus'],['thessaloniki','thessaloniki','Europe/Athens','Θεσσαλονίκη','Thessaloniki'],['bologna','bologna','Europe/Rome','Μπολόνια','Bologna'],['ferrara','ferrara','Europe/Rome','Φεράρα','Ferrara'],['venice','venice','Europe/Rome','Βενετία','Venice'],['nice','nice','Europe/Paris','Νίκαια','Nice'],['sofia','sofia','Europe/Sofia','Σόφια','Sofia']].map(function(x){return{u:'/'+x[0],img:'/c/'+x[1]+'_s.jpg',z:x[2],el:x[3],en:x[4]}});
+var s=document.getElementById('ask'),i=s.querySelector('input'),u=s.querySelector('.ak-c'),L;
+function hm(z){return new Date().toLocaleTimeString('en-GB',{timeZone:z,hour:'2-digit',minute:'2-digit'})}
+function off(z){try{var p={};new Intl.DateTimeFormat('en-GB',{timeZone:z,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(new Date()).forEach(function(x){p[x.type]=+x.value});var m=Math.round(Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)/6e4-Math.floor(Date.now()/6e4));return' · UTC'+(m<0?'−':'+')+Math.abs(m)/60}catch(e){return''}}
+function cities(){u.textContent='';P.forEach(function(c){var li=document.createElement('li'),a=document.createElement('a'),g=new Image(64,64),d=document.createElement('span'),b=document.createElement('b'),t=document.createElement('time');a.href=A+c.u+'?l='+L;g.loading='lazy';g.alt='';g.src=A+c.img;b.textContent=c[L];t.setAttribute('data-z',c.z);t.textContent=hm(c.z)+off(c.z);d.append(b,t);a.append(g,d);li.append(a);u.append(li)})}
+function draw(){var l=/^en/.test(document.documentElement.lang)?'en':'el';if(l===L)return;L=l;s.querySelectorAll('[data-ak]').forEach(function(e){e.textContent=T[L][e.getAttribute('data-ak')]});i.placeholder=T[L].ph[0];cities()}
+draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+setInterval(function(){u.querySelectorAll('time').forEach(function(t){var z=t.getAttribute('data-z');t.textContent=hm(z)+off(z)})},15000);
+fetch(A+'/poleis.json').then(function(r){return r.ok?r.json():null}).then(function(d){if(Array.isArray(d)&&d.length){var o=P.map(function(x){return x.u});d=d.filter(function(x){return x&&/^\/[a-z]*$/.test(x.u)&&/^\/c\/[a-z_]+\.jpg$/.test(x.img)&&x.el&&x.en&&x.z});d.sort(function(a,b){var x=o.indexOf(a.u),y=o.indexOf(b.u);return(x<0?99:x)-(y<0?99:y)});if(d.length){P=d;cities()}}}).catch(function(){});
+function go(q){location.href=A+'/?l='+L+(q?'#q='+encodeURIComponent(q):'')}
+s.querySelector('form').addEventListener('submit',function(e){e.preventDefault();go(i.value.trim())});
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition,m=s.querySelector('.ak-m'),r=null;if(SR){m.hidden=false;m.addEventListener('click',function(){if(r){r.stop();return}var got='';r=new SR();r.lang=L==='en'?'en-GB':'el-GR';r.interimResults=true;r.onresult=function(e){got=Array.from(e.results).map(function(x){return x[0].transcript}).join(' ').trim();i.value=got};r.onend=function(){r=null;m.lastChild.textContent=T[L].m;if(got)go(got);else i.focus()};i.value='';try{r.start();m.lastChild.textContent=T[L].a}catch(e){r=null;i.focus()}})}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0].length,d=0,h=45;setInterval(function(){if(document.hidden||document.activeElement===i)return;if(h-->0)return;var Q=T[L].ph;if(!d)d=-1;n+=d;if(n<=0){k=(k+1)%Q.length;d=1;n=0}if(d===1&&n>=Q[k].length){d=0;h=45}i.placeholder=Q[k].slice(0,n)||' '},55)}
+})();
+</script>
+</section>
+
 <!-- ANALYTICS — Inframind as real-time analytics consultancy -->
 <section id="analytics">
   <div class="analytics-inner">
