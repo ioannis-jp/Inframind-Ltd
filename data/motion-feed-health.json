@@ -3,32 +3,32 @@
  "$producer": "INFRAMIND LTD · daily_analytics.py",
  "$contact": "ipanagiotidis@me.com",
  "history_note": "History reset 2026-08-24. Pre-fix data (GTFS static frozen 2026-06-02..2026-08-07, planned figures understated) archived in data/archive/pre-fix/. Not comparable with v2.0 entries.",
- "generated_at": "2026-12-19T14:21:37.950342+00:00",
+ "generated_at": "2026-12-19T18:35:39.266743+00:00",
  "report_date": "2026-12-19",
  "feed_source": "http://20.19.98.194:8328/Api/api/gtfs-realtime",
  "feed_health": {
   "reachable": true,
   "probe_count_today": 74,
-  "last_probe_utc": "2026-12-19T14:20:41.782568+00:00",
-  "unique_trips_today": 1886,
-  "unique_vehicles_today": 377,
-  "unique_routes_today": 416
+  "last_probe_utc": "2026-12-19T18:30:44.344905+00:00",
+  "unique_trips_today": 1600,
+  "unique_vehicles_today": 331,
+  "unique_routes_today": 361
  },
  "coverage": {
   "stops_in_static_catalog": 5348,
-  "stops_with_live_updates": 4957,
-  "stops_idle_or_off_service": 391,
+  "stops_with_live_updates": 4526,
+  "stops_idle_or_off_service": 822,
   "stops_orphan_in_feed_not_in_catalog": 0,
-  "coverage_pct": 92.7
+  "coverage_pct": 84.6
  },
  "per_agency": {
   "2": {
    "agency_name": "ΟΣΥΠΑ",
    "region": "Πάφος",
    "stops_total": 884,
-   "stops_live": 843,
-   "stops_idle": 41,
-   "coverage_pct": 95.4
+   "stops_live": 581,
+   "stops_idle": 303,
+   "coverage_pct": 65.7
   },
   "4": {
    "agency_name": "ΟΣΕΑ",
@@ -50,25 +50,25 @@
    "agency_name": "ΕΜΕΛ",
    "region": "Λεμεσός",
    "stops_total": 1412,
-   "stops_live": 1306,
-   "stops_idle": 106,
-   "coverage_pct": 92.5
+   "stops_live": 1189,
+   "stops_idle": 223,
+   "coverage_pct": 84.2
   },
   "9": {
    "agency_name": "NPT",
    "region": "Λευκωσία",
    "stops_total": 1792,
-   "stops_live": 1630,
-   "stops_idle": 162,
-   "coverage_pct": 91.0
+   "stops_live": 1597,
+   "stops_idle": 195,
+   "coverage_pct": 89.1
   },
   "10": {
    "agency_name": "LPT",
    "region": "Λάρνακα",
    "stops_total": 1044,
-   "stops_live": 969,
-   "stops_idle": 75,
-   "coverage_pct": 92.8
+   "stops_live": 946,
+   "stops_idle": 98,
+   "coverage_pct": 90.6
   },
   "11": {
    "agency_name": "PAME EXPRESS",
