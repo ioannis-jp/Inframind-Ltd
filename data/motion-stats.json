@@ -1,32 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-19T08:45:45.727113+00:00",
-  "cyprus_local_time": "2026-12-19T10:45:45+02:00",
+  "generated_at_utc": "2026-12-19T08:50:46.193694+00:00",
+  "cyprus_local_time": "2026-12-19T10:50:46+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1491,
-    "km": 32252.2,
-    "stops": 4992,
-    "operators": 6,
-    "operators_list": [
-      "INTERCITY",
-      "LPT",
-      "NPT",
-      "ΕΜΕΛ",
-      "ΟΣΕΑ",
-      "ΟΣΥΠΑ"
-    ],
-    "routes": 417,
-    "vehicles_estimate": 391,
-    "fleet_capacity": 731,
-    "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 38745,
-    "window_end_cyprus_seconds": 60345
-  },
-  "observed_last_6h": {
-    "trips": 1445,
-    "km": 30515.7,
+    "trips": 1488,
+    "km": 32358.5,
     "stops": 4982,
     "operators": 6,
     "operators_list": [
@@ -37,14 +17,34 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
+    "routes": 415,
+    "vehicles_estimate": 394,
+    "fleet_capacity": 731,
+    "source": "GTFS static · MOTION ITS",
+    "window_start_cyprus_seconds": 39046,
+    "window_end_cyprus_seconds": 60646
+  },
+  "observed_last_6h": {
+    "trips": 1471,
+    "km": 30997.2,
+    "stops": 4983,
+    "operators": 6,
+    "operators_list": [
+      "INTERCITY",
+      "LPT",
+      "NPT",
+      "ΕΜΕΛ",
+      "ΟΣΕΑ",
+      "ΟΣΥΠΑ"
+    ],
     "vehicles_in_motion": 291,
-    "stop_arrivals_last_hour": 1343,
-    "stop_arrivals_vehicles_last_hour": 130,
+    "stop_arrivals_last_hour": 1334,
+    "stop_arrivals_vehicles_last_hour": 127,
     "source": "GTFS-RT · MOTION ITS",
     "probe_count": 72,
-    "first_probe_utc": "2026-12-19T02:50:44.192568+00:00",
-    "last_probe_utc": "2026-12-19T08:45:45.573791+00:00",
-    "km_exact_trips": 1443,
+    "first_probe_utc": "2026-12-19T02:56:30.848561+00:00",
+    "last_probe_utc": "2026-12-19T08:50:46.048093+00:00",
+    "km_exact_trips": 1469,
     "km_estimated_trips": 2,
     "km_unmatched_trips": 0
   }
