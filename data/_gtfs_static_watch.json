@@ -2,70 +2,70 @@
  "schema": "v1.0-gtfs-static-watch",
  "agencies": {
   "2": {
-   "local_feed_version": "ΟΣΥΠΑ20261219053736",
-   "local_feed_date": "20261219",
-   "last_probe_utc": "2026-12-20T03:25:41+00:00",
+   "local_feed_version": "ΟΣΥΠΑ20261220052916",
+   "local_feed_date": "20261220",
+   "last_probe_utc": "2026-12-20T03:45:43+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-20T03:05:41+00:00",
+   "last_get_utc": "2026-12-20T03:45:43+00:00",
    "validators": {
-    "length": "1110623"
+    "length": "1110619"
    },
-   "refreshed_utc": "2026-12-19T06:00:47+00:00"
+   "refreshed_utc": "2026-12-20T03:45:43+00:00"
   },
   "4": {
-   "local_feed_version": "ΟΣΕΑ20261219053736",
-   "local_feed_date": "20261219",
-   "last_probe_utc": "2026-12-20T03:25:41+00:00",
+   "local_feed_version": "ΟΣΕΑ20261220052916",
+   "local_feed_date": "20261220",
+   "last_probe_utc": "2026-12-20T03:45:43+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-20T03:05:41+00:00",
+   "last_get_utc": "2026-12-20T03:45:43+00:00",
    "validators": {
-    "length": "1255623"
+    "length": "1147781"
    },
-   "refreshed_utc": "2026-12-19T06:00:47+00:00"
+   "refreshed_utc": "2026-12-20T03:45:43+00:00"
   },
   "5": {
-   "local_feed_version": "INTERCITY20261219053736",
-   "local_feed_date": "20261219",
-   "last_probe_utc": "2026-12-20T03:25:41+00:00",
+   "local_feed_version": "INTERCITY20261220052916",
+   "local_feed_date": "20261220",
+   "last_probe_utc": "2026-12-20T03:45:43+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-20T03:05:41+00:00",
+   "last_get_utc": "2026-12-20T03:45:43+00:00",
    "validators": {
-    "length": "1155429"
+    "length": "1155756"
    },
-   "refreshed_utc": "2026-12-19T06:00:47+00:00"
+   "refreshed_utc": "2026-12-20T03:45:43+00:00"
   },
   "6": {
-   "local_feed_version": "ΕΜΕΛ20261219053736",
-   "local_feed_date": "20261219",
-   "last_probe_utc": "2026-12-20T03:25:41+00:00",
+   "local_feed_version": "ΕΜΕΛ20261220052916",
+   "local_feed_date": "20261220",
+   "last_probe_utc": "2026-12-20T03:45:43+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-20T03:05:41+00:00",
+   "last_get_utc": "2026-12-20T03:45:43+00:00",
    "validators": {
-    "length": "2584520"
+    "length": "2415251"
    },
-   "refreshed_utc": "2026-12-19T06:00:47+00:00"
+   "refreshed_utc": "2026-12-20T03:45:43+00:00"
   },
   "9": {
-   "local_feed_version": "NPT20261219053736",
-   "local_feed_date": "20261219",
-   "last_probe_utc": "2026-12-20T03:25:41+00:00",
+   "local_feed_version": "NPT20261220052916",
+   "local_feed_date": "20261220",
+   "last_probe_utc": "2026-12-20T03:45:43+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-20T03:05:41+00:00",
+   "last_get_utc": "2026-12-20T03:45:43+00:00",
    "validators": {
-    "length": "5288329"
+    "length": "5038627"
    },
-   "refreshed_utc": "2026-12-19T06:00:47+00:00"
+   "refreshed_utc": "2026-12-20T03:45:43+00:00"
   },
   "10": {
-   "local_feed_version": "LPT20261219053736",
-   "local_feed_date": "20261219",
-   "last_probe_utc": "2026-12-20T03:25:41+00:00",
+   "local_feed_version": "LPT20261220052916",
+   "local_feed_date": "20261220",
+   "last_probe_utc": "2026-12-20T03:45:43+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-20T03:05:41+00:00",
+   "last_get_utc": "2026-12-20T03:45:43+00:00",
    "validators": {
-    "length": "2093256"
+    "length": "2001035"
    },
-   "refreshed_utc": "2026-12-19T06:00:47+00:00"
+   "refreshed_utc": "2026-12-20T03:45:43+00:00"
   },
   "11": {
    "local_feed_version": "PAME_EXPRESS20261219053736",
@@ -1369,135 +1369,62 @@
   },
   "2026-12-20": {
    "2": {
-    "probes": 10,
+    "probes": 11,
     "first_probe_utc": "2026-12-20T00:00:41+00:00",
     "last_old_utc": "2026-12-20T03:25:41+00:00",
     "old_feed_version": "ΟΣΥΠΑ20261219053736",
-    "last_result": "unchanged (head)"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-20T03:45:43+00:00",
+    "feed_version": "ΟΣΥΠΑ20261220052916"
    },
    "4": {
-    "probes": 10,
+    "probes": 11,
     "first_probe_utc": "2026-12-20T00:00:41+00:00",
     "last_old_utc": "2026-12-20T03:25:41+00:00",
     "old_feed_version": "ΟΣΕΑ20261219053736",
-    "last_result": "unchanged (head)"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-20T03:45:43+00:00",
+    "feed_version": "ΟΣΕΑ20261220052916"
    },
    "5": {
-    "probes": 10,
+    "probes": 11,
     "first_probe_utc": "2026-12-20T00:00:41+00:00",
     "last_old_utc": "2026-12-20T03:25:41+00:00",
     "old_feed_version": "INTERCITY20261219053736",
-    "last_result": "unchanged (head)"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-20T03:45:43+00:00",
+    "feed_version": "INTERCITY20261220052916"
    },
    "6": {
-    "probes": 10,
+    "probes": 11,
     "first_probe_utc": "2026-12-20T00:00:41+00:00",
     "last_old_utc": "2026-12-20T03:25:41+00:00",
     "old_feed_version": "ΕΜΕΛ20261219053736",
-    "last_result": "unchanged (head)"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-20T03:45:43+00:00",
+    "feed_version": "ΕΜΕΛ20261220052916"
    },
    "9": {
-    "probes": 10,
+    "probes": 11,
     "first_probe_utc": "2026-12-20T00:00:41+00:00",
     "last_old_utc": "2026-12-20T03:25:41+00:00",
     "old_feed_version": "NPT20261219053736",
-    "last_result": "unchanged (head)"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-20T03:45:43+00:00",
+    "feed_version": "NPT20261220052916"
    },
    "10": {
-    "probes": 10,
+    "probes": 11,
     "first_probe_utc": "2026-12-20T00:00:41+00:00",
     "last_old_utc": "2026-12-20T03:25:41+00:00",
     "old_feed_version": "LPT20261219053736",
-    "last_result": "unchanged (head)"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-20T03:45:43+00:00",
+    "feed_version": "LPT20261220052916"
    }
   }
  },
  "log": [
-  {
-   "ts_utc": "2026-12-15T04:40:38+00:00",
-   "ag": "11",
-   "local_feed_version": "PAME_EXPRESS20261214054214",
-   "head_status": 200,
-   "head": {
-    "length": "18128"
-   },
-   "result": "unchanged (head)"
-  },
-  {
-   "ts_utc": "2026-12-15T05:00:46+00:00",
-   "ag": "2",
-   "local_feed_version": "ΟΣΥΠΑ20261214054214",
-   "head_status": 200,
-   "head": {
-    "length": "1110617"
-   },
-   "remote_feed_version": "ΟΣΥΠΑ20261214054214",
-   "remote_feed_date": "20261214",
-   "get": {
-    "length": "1110617"
-   },
-   "result": "same build"
-  },
-  {
-   "ts_utc": "2026-12-15T05:00:46+00:00",
-   "ag": "4",
-   "local_feed_version": "ΟΣΕΑ20261214054214",
-   "head_status": 200,
-   "head": {
-    "length": "1040945"
-   },
-   "remote_feed_version": "ΟΣΕΑ20261214054214",
-   "remote_feed_date": "20261214",
-   "get": {
-    "length": "1040945"
-   },
-   "result": "same build"
-  },
-  {
-   "ts_utc": "2026-12-15T05:00:46+00:00",
-   "ag": "5",
-   "local_feed_version": "INTERCITY20261214054214",
-   "head_status": 200,
-   "head": {
-    "length": "1162785"
-   },
-   "remote_feed_version": "INTERCITY20261214054214",
-   "remote_feed_date": "20261214",
-   "get": {
-    "length": "1162785"
-   },
-   "result": "same build"
-  },
-  {
-   "ts_utc": "2026-12-15T05:00:46+00:00",
-   "ag": "6",
-   "local_feed_version": "ΕΜΕΛ20261214054214",
-   "head_status": 200,
-   "head": {
-    "length": "3314946"
-   },
-   "remote_feed_version": "ΕΜΕΛ20261214054214",
-   "remote_feed_date": "20261214",
-   "get": {
-    "length": "3314946"
-   },
-   "result": "same build"
-  },
-  {
-   "ts_utc": "2026-12-15T05:00:46+00:00",
-   "ag": "9",
-   "local_feed_version": "NPT20261214054214",
-   "head_status": 200,
-   "head": {
-    "length": "4595296"
-   },
-   "remote_feed_version": "NPT20261214054214",
-   "remote_feed_date": "20261214",
-   "get": {
-    "length": "4595296"
-   },
-   "result": "same build"
-  },
   {
    "ts_utc": "2026-12-15T05:00:46+00:00",
    "ag": "10",
@@ -8997,8 +8924,98 @@
     "length": "2093256"
    },
    "result": "unchanged (head)"
+  },
+  {
+   "ts_utc": "2026-12-20T03:45:43+00:00",
+   "ag": "2",
+   "local_feed_version": "ΟΣΥΠΑ20261219053736",
+   "head_status": 200,
+   "head": {
+    "length": "1110619"
+   },
+   "remote_feed_version": "ΟΣΥΠΑ20261220052916",
+   "remote_feed_date": "20261220",
+   "get": {
+    "length": "1110619"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-20T03:45:43+00:00",
+   "ag": "4",
+   "local_feed_version": "ΟΣΕΑ20261219053736",
+   "head_status": 200,
+   "head": {
+    "length": "1147781"
+   },
+   "remote_feed_version": "ΟΣΕΑ20261220052916",
+   "remote_feed_date": "20261220",
+   "get": {
+    "length": "1147781"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-20T03:45:43+00:00",
+   "ag": "5",
+   "local_feed_version": "INTERCITY20261219053736",
+   "head_status": 200,
+   "head": {
+    "length": "1155756"
+   },
+   "remote_feed_version": "INTERCITY20261220052916",
+   "remote_feed_date": "20261220",
+   "get": {
+    "length": "1155756"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-20T03:45:43+00:00",
+   "ag": "6",
+   "local_feed_version": "ΕΜΕΛ20261219053736",
+   "head_status": 200,
+   "head": {
+    "length": "2415251"
+   },
+   "remote_feed_version": "ΕΜΕΛ20261220052916",
+   "remote_feed_date": "20261220",
+   "get": {
+    "length": "2415251"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-20T03:45:43+00:00",
+   "ag": "9",
+   "local_feed_version": "NPT20261219053736",
+   "head_status": 200,
+   "head": {
+    "length": "5038627"
+   },
+   "remote_feed_version": "NPT20261220052916",
+   "remote_feed_date": "20261220",
+   "get": {
+    "length": "5038627"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-20T03:45:43+00:00",
+   "ag": "10",
+   "local_feed_version": "LPT20261219053736",
+   "head_status": 200,
+   "head": {
+    "length": "2001035"
+   },
+   "remote_feed_version": "LPT20261220052916",
+   "remote_feed_date": "20261220",
+   "get": {
+    "length": "2001035"
+   },
+   "result": "new build"
   }
  ],
  "note": "Every probe of the MOTION open-data portal for the daily GTFS static bundles. days[YYYY-MM-DD][agency].new_seen_utc = first probe that found that day's build; last_old_utc = last probe that still found the previous build. The build appeared between the two (UTC).",
- "updated_utc": "2026-12-20T03:25:43.754706+00:00"
+ "updated_utc": "2026-12-20T03:45:55.718124+00:00"
 }
