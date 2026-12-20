@@ -530,7 +530,11 @@ function renderLiveProof() {
   }, 9000); // αργή, θεσμική εναλλαγή
 }
 
-fetch('/data/motion-stats.json')
+// Live data straight from GitHub (as on the home page), so it does not depend on
+// a Netlify rebuild. If GitHub is unreachable, use the copy deployed with the site.
+fetch('https://raw.githubusercontent.com/ioannis-jp/Inframind-Ltd/main/data/motion-stats.json', { cache: 'no-store' })
+  .then(r => r.ok ? r : Promise.reject())
+  .catch(() => fetch('/data/motion-stats.json'))
   .then(r => r.json())
   .then(j => {
     const o = j.observed_last_6h || {};

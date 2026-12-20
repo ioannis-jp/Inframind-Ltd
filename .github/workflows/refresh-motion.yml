@@ -4,13 +4,18 @@ on:
   schedule:
     # Native GitHub cron is unreliable at sub-hour cadences. We keep a low-rate
     # safety cron here, but the primary trigger is the Cloudflare Worker which
-    # fires workflow_dispatch every 5 minutes (data refresh) + at 6h boundaries
-    # with deploy=true to fire a Netlify rebuild.
+    # fires workflow_dispatch every 5 minutes (data refresh).
+    # Netlify rebuild: ONCE a day (see the deploy check below).
     - cron: "0 3,9,15,21 * * *"
   workflow_dispatch:
     inputs:
       deploy:
-        description: "Set to 'true' to OMIT [skip ci] so Netlify rebuilds. Default 'false' = data-only commit."
+        description: "Ignored since 2026-12-20. Kept only because the Cloudflare Worker still sends it."
+        required: false
+        default: "false"
+        type: string
+      force_deploy:
+        description: "Set to 'true' to rebuild the Netlify site now (15 credits)."
         required: false
         default: "false"
         type: string
@@ -37,7 +42,7 @@ jobs:
           # (observed 2026-07-09: runs 10955/10964/10968).
           ref: main
           # Enough history for the self-scheduled deploy check below to see
-          # the last "(6h deploy)" commit (~12 data commits/h × 6h + margin).
+          # a "(daily deploy)" commit of the same hour (~12 data commits/h).
           fetch-depth: 150
 
       - name: Set up Python
@@ -58,7 +63,7 @@ jobs:
 
       - name: Commit and push if changed
         env:
-          DEPLOY_INPUT: ${{ github.event.inputs.deploy }}
+          FORCE_DEPLOY: ${{ github.event.inputs.force_deploy }}
         run: |
           set -e
           git config user.name  "inframind-bot"
@@ -77,36 +82,35 @@ jobs:
           # Default commits use [skip ci] so Netlify does NOT rebuild (data is
           # fetched directly from raw.githubusercontent.com — no rebuild needed).
           #
-          # Deploy decision (self-scheduled — does NOT depend on the Cloudflare
-          # Worker version, which was found on 2026-06-10 to never send
-          # deploy=true):
-          #   1. Explicit workflow_dispatch input deploy=true always deploys.
-          #   2. Otherwise, during the 00/06/12/18 UTC hours, the FIRST run
-          #      that finds no "(6h deploy)" commit in the last 5 hours
-          #      deploys. Max 4 deploys/day = 60 credits/day cap.
+          # Deploy decision. Until 2026-12-20 this rebuilt 4 times a day
+          # (60 credits/day, ~1,800/month against a 1,000 plan). Both pages now
+          # read live data from raw.githubusercontent.com, so one rebuild a day
+          # is enough to keep the deployed copy of data/ fresh (~450/month):
+          #   1. force_deploy=true (manual run) always deploys.
+          #   2. Otherwise the FIRST run in the 03 UTC hour that finds no
+          #      "(daily deploy)" commit in the last 5 hours deploys.
+          #   The old "deploy" input is ignored on purpose: the Cloudflare
+          #   Worker may send deploy=true at 00/06/12/18 UTC.
           DO_DEPLOY=0
-          if [ "${DEPLOY_INPUT:-false}" = "true" ]; then
+          if [ "${FORCE_DEPLOY:-false}" = "true" ]; then
             DO_DEPLOY=1
-            echo "[deploy-check] explicit deploy=true input"
+            echo "[deploy-check] explicit force_deploy=true input"
           else
             hour=$(date -u +%H)
-            case "$hour" in
-              00|06|12|18)
-                if git log --since="5 hours ago" --grep="(6h deploy)" --oneline | grep -q .; then
-                  echo "[deploy-check] hour $hour UTC but a deploy already happened in the last 5h — skip"
-                else
-                  DO_DEPLOY=1
-                  echo "[deploy-check] hour $hour UTC, no deploy in last 5h — deploying"
-                fi
-                ;;
-              *)
-                echo "[deploy-check] hour $hour UTC — data-only"
-                ;;
-            esac
+            if [ "$hour" = "03" ]; then
+              if git log --since="5 hours ago" --grep="(daily deploy)" --oneline | grep -q .; then
+                echo "[deploy-check] hour $hour UTC but today's deploy already happened — skip"
+              else
+                DO_DEPLOY=1
+                echo "[deploy-check] hour $hour UTC, no deploy yet today — deploying"
+              fi
+            else
+              echo "[deploy-check] hour $hour UTC — data-only"
+            fi
           fi
 
           if [ "$DO_DEPLOY" = "1" ]; then
-            COMMIT_MSG="chore(data): refresh MOTION stats - $ts (6h deploy)"
+            COMMIT_MSG="chore(data): refresh MOTION stats - $ts (daily deploy)"
             echo "[commit] Deploy commit (no [skip ci]) — Netlify WILL rebuild."
           else
             COMMIT_MSG="chore(data): refresh MOTION stats - $ts [skip ci]"
