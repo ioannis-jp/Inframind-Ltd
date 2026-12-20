@@ -49,7 +49,7 @@ HISTORY_NOTE = (
     "data/archive/pre-fix/. Not comparable with v2.0 entries."
 )
 PRODUCER = "INFRAMIND LTD · daily_analytics.py"
-CONTACT = "ipanagiotidis@me.com"
+CONTACT = "info@inframind.eu"
 FEED_SOURCE = "http://20.19.98.194:8328/Api/api/gtfs-realtime"
 HAVERSINE_TO_ROAD = 1.07
 HISTORY_MAX_ENTRIES = 400
