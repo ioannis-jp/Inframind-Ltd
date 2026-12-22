@@ -59,6 +59,7 @@ jobs:
         env:
           MOTION_FEED_URL: ${{ secrets.MOTION_FEED_URL || 'http://20.19.98.194:8328/Api/api/gtfs-realtime' }}
           ROLLING_HOURS: "6"
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}   # read-only totals from Threesixty PM
         run: python scripts/refresh_motion_data.py
 
       - name: Commit and push if changed

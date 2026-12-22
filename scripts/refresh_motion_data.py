@@ -887,6 +887,105 @@ def update_rolling(snapshot):
     return buf
 
 
+# ─── Threesixty PM (360) — the single verified source for what actually ran ──
+# 2026-12-22: the website used to count stop arrivals by diffing 5-minute probes.
+# MOTION removes a stop from the feed as soon as the bus passes it, so most
+# arrivals were missed (1,493/h shown vs 9,643/h recorded), and "executed"
+# included trips that were listed but had not started. 360 measures the feed
+# every minute, records every stop passage once and judges validity (rule K1).
+# The website now READS those numbers; it does not count on its own.
+SITE_360_URL = os.environ.get(
+    "SITE_360_URL",
+    "https://ftshckgmjkjiwoeldjug.supabase.co/rest/v1/site_motion_cache?select=payload&id=eq.1",
+)
+SITE_360_MAX_AGE_MIN = 10
+
+
+def fetch_360():
+    """The ready-made 6-hour totals of 360. Raises on anything unusable."""
+    key = os.environ.get("SUPABASE_ANON_KEY")
+    if not key:
+        raise RuntimeError("SUPABASE_ANON_KEY missing")
+    last = None
+    for attempt in range(3):
+        try:
+            resp = requests.get(SITE_360_URL, headers={"apikey": key, "Authorization": f"Bearer {key}"}, timeout=15)
+            resp.raise_for_status()
+            rows = resp.json()
+            return check_360(rows[0]["payload"] if rows else None)
+        except Exception as e:  # noqa: BLE001 — retried, then reported by the caller
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"360 not available: {last}")
+
+
+def check_360(d):
+    """Refuse numbers that cannot be right, instead of publishing them."""
+    if not isinstance(d, dict) or d.get("schema") != "site-motion-1":
+        raise ValueError("unexpected 360 payload")
+    age = (now_utc() - datetime.fromisoformat(d["at"])).total_seconds() / 60.0
+    if age > SITE_360_MAX_AGE_MIN:
+        raise ValueError(f"360 totals are {age:.0f} min old")
+    v = {k: int(d[k]) for k in ("trips", "vehicles", "stops", "events", "arrivals_1h", "vehicles_1h")}
+    if min(v.values()) < 0 or v["vehicles_1h"] > v["vehicles"] or v["arrivals_1h"] > v["events"] or v["trips"] > v["events"]:
+        raise ValueError(f"inconsistent 360 totals: {v}")
+    if v["vehicles"] > VEHICLES_MAX or v["stops"] > STOPS_MAX or len(d.get("trip_stops") or {}) != v["trips"]:
+        raise ValueError(f"360 totals out of range: {v}")
+    return d
+
+
+def observed_from_360(d, schedule):
+    """Website panel from the 360 totals. Kilometres = route length × share of
+    the trip's stops actually passed inside the window (same method as 360)."""
+    trip_distances, meta = load_trip_distances()
+    route_dist_m = build_route_distance_table(trip_distances, meta)
+    sched = (schedule or {}).get("trips", {})
+    total_m, exact, estimated, unmatched = 0.0, 0, 0, 0
+    for tid, n in d["trip_stops"].items():
+        length = trip_distances.get(tid)
+        if length:
+            exact += 1
+        else:
+            length = route_dist_m.get((meta.get(tid) or {}).get("route_id"))
+            if not length:
+                unmatched += 1
+                continue
+            estimated += 1
+        n_stops = len((sched.get(tid) or {}).get("stops") or [])
+        total_m += length * (min(1.0, n / n_stops) if n_stops else 1.0)
+    lookup = route_to_agency()
+    operators = sorted({lookup[str(r)] for r in d.get("routes", []) if str(r) in lookup})
+    q = d.get("quality") or {}
+    return {
+        "trips": d["trips"],
+        "km": round(total_m / 1000.0, 1),
+        "stops": d["stops"],
+        "operators": len(operators),
+        "operators_list": operators,
+        "vehicles_in_motion": d["vehicles"],
+        "stop_arrivals_last_hour": d["arrivals_1h"],
+        "stop_arrivals_vehicles_last_hour": d["vehicles_1h"],
+        "source": "Threesixty PM · GTFS-RT MOTION ITS",
+        "probe_count": q.get("measured"),
+        "valid_probe_count": q.get("valid"),
+        "quality_rule": q.get("rule"),
+        "last_probe_utc": q.get("last_valid_at") or d["at"],
+        "km_exact_trips": exact,
+        "km_estimated_trips": estimated,
+        "km_unmatched_trips": unmatched,
+    }
+
+
+def last_published_observed():
+    """Previous 360 panel, kept (with its own older timestamp) while 360 is
+    unreachable. Panels that did not come from 360 are never reused."""
+    try:
+        o = json.loads(MOTION_STATS_PATH.read_text()).get("observed_last_6h") or {}
+        return o if str(o.get("source", "")).startswith("Threesixty PM") else None
+    except Exception:
+        return None
+
+
 # ─── Window computations ───────────────────────────────────────────────────
 def compute_planned_next_6h(schedule):
     """Trips whose first scheduled departure is in [now_cyprus, now_cyprus + 6h].
@@ -1310,7 +1409,18 @@ def main():
     try:
         schedule = load_today_schedule()
         planned = compute_planned_next_6h(schedule)
-        observed = compute_observed_last_6h(buf)
+        try:
+            d360 = fetch_360()
+            observed = observed_from_360(d360, schedule)
+            rt_degraded = bool((d360.get("quality") or {}).get("degraded"))
+        except Exception as e:
+            print(f"[WARN] {e} — keeping the last 360 numbers with their own time", file=sys.stderr)
+            observed, rt_degraded = last_published_observed(), True
+            if observed is None:
+                raise
+            age = (now_utc() - datetime.fromisoformat(observed["last_probe_utc"])).total_seconds() / 60.0
+            if age > 60:
+                errors.append(("360", str(e)))
         write_motion_stats(planned, observed, rt_degraded=rt_degraded)
     except Exception as e:
         print(f"[ERROR] dual-window write failed: {e}", file=sys.stderr)
