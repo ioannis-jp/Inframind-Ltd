@@ -4981,9 +4981,10 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
         en: { now: 'just now',   min: 'min',    hour: 'h',    day: 'd',     ago: 'ago' },
       }[lang];
       if (sec < 45) return L.now;
-      if (sec < 3600) return `${L.ago} ${Math.round(sec/60)} ${L.min}`;
-      if (sec < 86400) return `${L.ago} ${Math.round(sec/3600)} ${L.hour}`;
-      return `${L.ago} ${Math.round(sec/86400)} ${L.day}`;
+      const rel = (n, unit) => (lang === 'en' ? `${n} ${unit} ${L.ago}` : `${L.ago} ${n} ${unit}`);
+      if (sec < 3600) return rel(Math.max(1, Math.round(sec/60)), L.min);
+      if (sec < 86400) return rel(Math.round(sec/3600), L.hour);
+      return rel(Math.round(sec/86400), L.day);
     }
     function setFreshness(elId, isoUtc) {
       const el = document.getElementById(elId);
@@ -5012,6 +5013,47 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
 
     const STOPS_MAX = 5314;
     const VEHICLES_MAX = 731;
+
+    // An open page follows the data: every minute it looks for newer numbers and
+    // moves each figure from its old value to the new one (no reset to zero).
+    function keepLive(seen, setRange, fmtHHMM) {
+      const shown = {};
+      function move(id, val, fmt) {
+        const el = document.getElementById(id);
+        if (!el || !Number.isFinite(val)) return;
+        const from = shown[id] ?? parseFloat(el.getAttribute('data-final') || '0');
+        shown[id] = val; el.setAttribute('data-final', String(val));
+        if (from === val || document.hidden) { el.textContent = fmt(val); return; }
+        const t0 = performance.now();
+        (function tick(t) {
+          const k = Math.min(1, Math.max(0, (t - t0) / 900)); const e = 1 - Math.pow(1 - k, 3);
+          el.textContent = fmt(k < 1 ? Math.round(from + (val - from) * e) : val);
+          if (k < 1 && shown[id] === val) requestAnimationFrame(tick);
+        })(t0);
+      }
+      function refresh() {
+        if (document.hidden) return;
+        fetch(DATA_BASE + '/motion-stats.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+          if (!d || !(d.generated_at_utc > seen)) return;
+          seen = d.generated_at_utc;
+          const p = d.planned_next_6h || {}, o = d.observed_last_6h || {};
+          move('dwPlannedTrips', p.trips, formatInt); move('dwPlannedKm', Math.round(p.km || 0), formatKm); move('dwPlannedStops', Math.min(p.stops || 0, STOPS_MAX), formatInt); move('dwPlannedVehicles', Math.min(p.vehicles_estimate || 0, VEHICLES_MAX), formatInt);
+          move('dwObservedTrips', o.trips, formatInt); move('dwObservedKm', Math.round(o.km || 0), formatKm); move('dwObservedStops', Math.min(o.stops || 0, STOPS_MAX), formatInt); move('dwObservedVehicles', Math.min(o.vehicles_in_motion || 0, VEHICLES_MAX), formatInt);
+          setFreshness('dwPlannedFreshness', d.generated_at_utc); setFreshness('dwObservedFreshness', o.last_probe_utc || d.generated_at_utc);
+          __boardMessages = buildBoardMessages(p, o);
+          const now = new Date((d.cyprus_local_time || '').replace(/\+\d{2}:\d{2}$/, ''));
+          if (!isNaN(now.getTime())) { const h = (d.window_hours || 6) * 36e5; setRange('dwPlannedRange', fmtHHMM(now), fmtHHMM(new Date(now.getTime() + h)), true); setRange('dwObservedRange', fmtHHMM(new Date(now.getTime() - h)), fmtHHMM(now), false); }
+          const ts = document.getElementById('liveTimestamp'); if (ts) ts.textContent = ts.textContent.replace(/^[\d-]+ [\d:]+/, (d.cyprus_local_time || '').split('T').join(' ').replace(/\+\d{2}:\d{2}$/, ''));
+          const board = document.getElementById('dwArrivalsBoard'), typer = document.getElementById('dwArrivalsTyper');
+          if (board && o.stop_arrivals_last_hour > 0) {
+            board.setAttribute('data-arrivals', String(o.stop_arrivals_last_hour)); board.setAttribute('data-arrival-buses', String(o.stop_arrivals_vehicles_last_hour || 0));
+            if (typer && __arrivalsTyped) { if (__arrivalsTimer) { clearTimeout(__arrivalsTimer); __arrivalsTimer = null; } typer.innerHTML = arrivalsBoardMessage(o.stop_arrivals_last_hour, o.stop_arrivals_vehicles_last_hour || 0); }
+          }
+        }).catch(() => {});
+      }
+      setInterval(refresh, 60000);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+    }
 
     fetch(DATA_BASE + '/motion-stats.json', { cache: 'no-store' })
       .then(r => r.ok ? r.json() : Promise.reject())
@@ -5110,6 +5152,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
         // Mark panels animated so the IntersectionObserver doesn't trigger
         // a second animation pass (numbers already animated by applyMetric).
         panels.forEach(p => { p.dataset.animated = '1'; });
+        keepLive(d.generated_at_utc, setRange, fmtHHMM);
       })
       .catch(() => {
         const ts = document.getElementById('liveTimestamp');
@@ -5351,9 +5394,10 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
         en: { now: 'just now',     min: 'min',    hour: 'h',      day: 'd',     ago: 'ago' },
       }[lang];
       if (sec < 45) return L.now;
-      if (sec < 3600) return `${L.ago} ${Math.round(sec/60)} ${L.min}`;
-      if (sec < 86400) return `${L.ago} ${Math.round(sec/3600)} ${L.hour}`;
-      return `${L.ago} ${Math.round(sec/86400)} ${L.day}`;
+      const rel = (n, unit) => (lang === 'en' ? `${n} ${unit} ${L.ago}` : `${L.ago} ${n} ${unit}`);
+      if (sec < 3600) return rel(Math.max(1, Math.round(sec/60)), L.min);
+      if (sec < 86400) return rel(Math.round(sec/3600), L.hour);
+      return rel(Math.round(sec/86400), L.day);
     }
     function setFreshness(elId, isoUtc) {
       const el = document.getElementById(elId);

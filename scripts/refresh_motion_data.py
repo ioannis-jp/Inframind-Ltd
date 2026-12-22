@@ -969,6 +969,7 @@ def observed_from_360(d, schedule):
         "probe_count": q.get("measured"),
         "valid_probe_count": q.get("valid"),
         "quality_rule": q.get("rule"),
+        "source_at": d["at"],  # which 360 totals these are; 360 checks them back
         "last_probe_utc": q.get("last_valid_at") or d["at"],
         "km_exact_trips": exact,
         "km_estimated_trips": estimated,
@@ -1213,7 +1214,7 @@ def _empty_panel(source):
     }
 
 
-def write_motion_stats(planned, observed, rt_degraded=False):
+def write_motion_stats(planned, observed, rt_degraded=False, control=None):
     payload = {
         "schema": "v3.0-dual-window",
         "generated_at_utc": now_utc().isoformat(),
@@ -1224,6 +1225,9 @@ def write_motion_stats(planned, observed, rt_degraded=False):
         "rt_degraded": rt_degraded,
         "planned_next_6h": planned,
         "observed_last_6h": observed,
+        # Our own separate 5-minute probes. Never displayed: 360 uses them to
+        # verify its numbers against a second, independent measurement.
+        "control": control,
     }
     MOTION_STATS_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2))
     print(
@@ -1421,7 +1425,9 @@ def main():
             age = (now_utc() - datetime.fromisoformat(observed["last_probe_utc"])).total_seconds() / 60.0
             if age > 60:
                 errors.append(("360", str(e)))
-        write_motion_stats(planned, observed, rt_degraded=rt_degraded)
+        own = compute_observed_last_6h(buf)
+        control = {"vehicles": own.get("vehicles_in_motion", 0), "probes": len(buf), "last_probe_utc": own.get("last_probe_utc")}
+        write_motion_stats(planned, observed, rt_degraded=rt_degraded, control=control)
     except Exception as e:
         print(f"[ERROR] dual-window write failed: {e}", file=sys.stderr)
         errors.append(("dual_window", str(e)))
