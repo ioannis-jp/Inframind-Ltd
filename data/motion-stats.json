@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-23T09:26:22.774872+00:00",
-  "cyprus_local_time": "2026-12-23T11:26:22+02:00",
+  "generated_at_utc": "2026-12-23T09:31:04.898894+00:00",
+  "cyprus_local_time": "2026-12-23T11:31:04+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 2193,
-    "km": 45317.2,
-    "stops": 5235,
+    "trips": 2194,
+    "km": 45245.9,
+    "stops": 5234,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 500,
-    "vehicles_estimate": 622,
+    "routes": 496,
+    "vehicles_estimate": 621,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 41181,
-    "window_end_cyprus_seconds": 62781
+    "window_start_cyprus_seconds": 41463,
+    "window_end_cyprus_seconds": 63063
   },
   "observed_last_6h": {
-    "trips": 676,
-    "km": 6952.1,
-    "stops": 3616,
+    "trips": 686,
+    "km": 7350.8,
+    "stops": 3710,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -40,21 +40,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 388,
-    "stop_arrivals_last_hour": 8088,
-    "stop_arrivals_vehicles_last_hour": 379,
+    "stop_arrivals_last_hour": 8171,
+    "stop_arrivals_vehicles_last_hour": 378,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 101,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-23T09:26:00.174017+00:00",
-    "last_probe_utc": "2026-12-23T09:25:02.274156+00:00",
-    "km_exact_trips": 676,
+    "source_at": "2026-12-23T09:30:00.306718+00:00",
+    "last_probe_utc": "2026-12-23T09:29:01.701272+00:00",
+    "km_exact_trips": 686,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 472,
+    "vehicles": 474,
     "probes": 72,
-    "last_probe_utc": "2026-12-23T09:26:21.762847+00:00"
+    "last_probe_utc": "2026-12-23T09:31:03.924784+00:00"
   }
 }
