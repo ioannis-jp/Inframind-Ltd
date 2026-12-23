@@ -1,12 +1,33 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-23T12:46:03.534310+00:00",
-  "cyprus_local_time": "2026-12-23T14:46:03+02:00",
+  "generated_at_utc": "2026-12-23T12:51:01.323988+00:00",
+  "cyprus_local_time": "2026-12-23T14:51:01+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1881,
-    "km": 37846.6,
+    "trips": 1861,
+    "km": 37655.7,
+    "stops": 4973,
+    "operators": 7,
+    "operators_list": [
+      "INTERCITY",
+      "LPT",
+      "NPT",
+      "PAME",
+      "ΕΜΕΛ",
+      "ΟΣΕΑ",
+      "ΟΣΥΠΑ"
+    ],
+    "routes": 419,
+    "vehicles_estimate": 589,
+    "fleet_capacity": 731,
+    "source": "GTFS static · MOTION ITS",
+    "window_start_cyprus_seconds": 53460,
+    "window_end_cyprus_seconds": 75060
+  },
+  "observed_last_6h": {
+    "trips": 1834,
+    "km": 29884.7,
     "stops": 4978,
     "operators": 7,
     "operators_list": [
@@ -18,43 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 424,
-    "vehicles_estimate": 584,
-    "fleet_capacity": 731,
-    "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 53162,
-    "window_end_cyprus_seconds": 74762
-  },
-  "observed_last_6h": {
-    "trips": 1804,
-    "km": 29328.3,
-    "stops": 4955,
-    "operators": 7,
-    "operators_list": [
-      "INTERCITY",
-      "LPT",
-      "NPT",
-      "PAME",
-      "ΕΜΕΛ",
-      "ΟΣΕΑ",
-      "ΟΣΥΠΑ"
-    ],
-    "vehicles_in_motion": 513,
-    "stop_arrivals_last_hour": 9900,
-    "stop_arrivals_vehicles_last_hour": 431,
+    "vehicles_in_motion": 515,
+    "stop_arrivals_last_hour": 10097,
+    "stop_arrivals_vehicles_last_hour": 440,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
-    "valid_probe_count": 267,
+    "valid_probe_count": 271,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-23T12:46:00.084192+00:00",
-    "last_probe_utc": "2026-12-23T12:45:01.313275+00:00",
-    "km_exact_trips": 1804,
+    "source_at": "2026-12-23T12:50:00.191979+00:00",
+    "last_probe_utc": "2026-12-23T12:49:00.881454+00:00",
+    "km_exact_trips": 1834,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 522,
+    "vehicles": 523,
     "probes": 73,
-    "last_probe_utc": "2026-12-23T12:46:02.521757+00:00"
+    "last_probe_utc": "2026-12-23T12:51:00.465315+00:00"
   }
 }
