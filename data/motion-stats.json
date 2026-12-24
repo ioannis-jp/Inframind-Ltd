@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-24T13:41:03.891743+00:00",
-  "cyprus_local_time": "2026-12-24T15:41:03+02:00",
+  "generated_at_utc": "2026-12-24T13:46:05.059860+00:00",
+  "cyprus_local_time": "2026-12-24T15:46:05+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1074,
-    "km": 23234.2,
+    "trips": 1067,
+    "km": 22963.0,
     "stops": 4051,
     "operators": 6,
     "operators_list": [
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 281,
-    "vehicles_estimate": 342,
+    "routes": 280,
+    "vehicles_estimate": 344,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 56462,
-    "window_end_cyprus_seconds": 78062
+    "window_start_cyprus_seconds": 56764,
+    "window_end_cyprus_seconds": 78364
   },
   "observed_last_6h": {
-    "trips": 1534,
-    "km": 27993.1,
-    "stops": 4423,
+    "trips": 1524,
+    "km": 27968.4,
+    "stops": 4426,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,21 +38,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 338,
-    "stop_arrivals_last_hour": 6321,
-    "stop_arrivals_vehicles_last_hour": 267,
+    "stop_arrivals_last_hour": 6308,
+    "stop_arrivals_vehicles_last_hour": 264,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-24T13:40:00.133301+00:00",
-    "last_probe_utc": "2026-12-24T13:39:01.148993+00:00",
-    "km_exact_trips": 1534,
+    "source_at": "2026-12-24T13:46:00.116773+00:00",
+    "last_probe_utc": "2026-12-24T13:45:01.330595+00:00",
+    "km_exact_trips": 1524,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 337,
-    "probes": 73,
-    "last_probe_utc": "2026-12-24T13:41:02.857769+00:00"
+    "vehicles": 338,
+    "probes": 74,
+    "last_probe_utc": "2026-12-24T13:46:04.082332+00:00"
   }
 }
