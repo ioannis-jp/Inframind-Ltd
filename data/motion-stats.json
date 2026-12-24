@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-24T05:06:00.515177+00:00",
-  "cyprus_local_time": "2026-12-24T07:06:00+02:00",
+  "generated_at_utc": "2026-12-24T05:11:15.151363+00:00",
+  "cyprus_local_time": "2026-12-24T07:11:15+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1618,
-    "km": 33947.6,
+    "trips": 1615,
+    "km": 34053.6,
     "stops": 4921,
     "operators": 6,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 403,
-    "vehicles_estimate": 447,
+    "vehicles_estimate": 443,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 25559,
-    "window_end_cyprus_seconds": 47159
+    "window_start_cyprus_seconds": 25874,
+    "window_end_cyprus_seconds": 47474
   },
   "observed_last_6h": {
-    "trips": 252,
-    "km": 564.5,
-    "stops": 2040,
+    "trips": 278,
+    "km": 567.9,
+    "stops": 2161,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 152,
-    "stop_arrivals_last_hour": 3557,
-    "stop_arrivals_vehicles_last_hour": 142,
+    "vehicles_in_motion": 160,
+    "stop_arrivals_last_hour": 3840,
+    "stop_arrivals_vehicles_last_hour": 148,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-24T05:04:00.10402+00:00",
-    "last_probe_utc": "2026-12-24T05:03:00.923859+00:00",
-    "km_exact_trips": 37,
+    "source_at": "2026-12-24T05:10:00.199317+00:00",
+    "last_probe_utc": "2026-12-24T05:09:00.656849+00:00",
+    "km_exact_trips": 39,
     "km_estimated_trips": 0,
-    "km_unmatched_trips": 215
+    "km_unmatched_trips": 239
   },
   "control": {
-    "vehicles": 166,
+    "vehicles": 171,
     "probes": 74,
-    "last_probe_utc": "2026-12-24T05:05:59.792577+00:00"
+    "last_probe_utc": "2026-12-24T05:11:14.472747+00:00"
   }
 }
