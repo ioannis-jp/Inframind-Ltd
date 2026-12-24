@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-24T04:41:00.904959+00:00",
-  "cyprus_local_time": "2026-12-24T06:41:00+02:00",
+  "generated_at_utc": "2026-12-24T04:46:12.780033+00:00",
+  "cyprus_local_time": "2026-12-24T06:46:12+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1593,
-    "km": 33477.9,
-    "stops": 4952,
+    "trips": 1594,
+    "km": 33515.8,
+    "stops": 4929,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 406,
+    "routes": 402,
     "vehicles_estimate": 443,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 24060,
-    "window_end_cyprus_seconds": 45660
+    "window_start_cyprus_seconds": 24372,
+    "window_end_cyprus_seconds": 45972
   },
   "observed_last_6h": {
-    "trips": 187,
-    "km": 612.8,
-    "stops": 1583,
+    "trips": 196,
+    "km": 580.9,
+    "stops": 1705,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,21 +38,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 130,
-    "stop_arrivals_last_hour": 2517,
-    "stop_arrivals_vehicles_last_hour": 116,
+    "stop_arrivals_last_hour": 2784,
+    "stop_arrivals_vehicles_last_hour": 117,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-24T04:40:00.218846+00:00",
-    "last_probe_utc": "2026-12-24T04:39:00.600047+00:00",
-    "km_exact_trips": 39,
+    "source_at": "2026-12-24T04:46:00.128676+00:00",
+    "last_probe_utc": "2026-12-24T04:45:01.731905+00:00",
+    "km_exact_trips": 38,
     "km_estimated_trips": 0,
-    "km_unmatched_trips": 148
+    "km_unmatched_trips": 158
   },
   "control": {
-    "vehicles": 137,
-    "probes": 74,
-    "last_probe_utc": "2026-12-24T04:41:00.210501+00:00"
+    "vehicles": 134,
+    "probes": 73,
+    "last_probe_utc": "2026-12-24T04:46:12.106234+00:00"
   }
 }
