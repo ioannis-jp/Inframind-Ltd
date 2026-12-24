@@ -32,3 +32,15 @@
   to = "/"
   status = 404
   force = true
+
+# Old addresses that Google still remembers (Search Console, 404 since July 2026).
+# Exact paths only: files inside /data/ are not affected.
+[[redirects]]
+  from = "/motion-its"
+  to = "/#live-ops"
+  status = 301
+
+[[redirects]]
+  from = "/data"
+  to = "/#live-ops"
+  status = 301
