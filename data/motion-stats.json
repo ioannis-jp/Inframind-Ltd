@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-24T01:51:04.796970+00:00",
-  "cyprus_local_time": "2026-12-24T03:51:04+02:00",
+  "generated_at_utc": "2026-12-24T01:56:00.948697+00:00",
+  "cyprus_local_time": "2026-12-24T03:56:00+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1146,
-    "km": 23852.8,
-    "stops": 4961,
+    "trips": 1157,
+    "km": 24020.6,
+    "stops": 4964,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 418,
+    "routes": 419,
     "vehicles_estimate": 448,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 13864,
-    "window_end_cyprus_seconds": 35464
+    "window_start_cyprus_seconds": 14160,
+    "window_end_cyprus_seconds": 35760
   },
   "observed_last_6h": {
-    "trips": 291,
-    "km": 5572.2,
-    "stops": 1758,
+    "trips": 267,
+    "km": 5241.8,
+    "stops": 1665,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 130,
-    "stop_arrivals_last_hour": 4,
-    "stop_arrivals_vehicles_last_hour": 4,
+    "vehicles_in_motion": 122,
+    "stop_arrivals_last_hour": 10,
+    "stop_arrivals_vehicles_last_hour": 5,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-24T01:50:00.228198+00:00",
-    "last_probe_utc": "2026-12-24T01:49:00.530581+00:00",
-    "km_exact_trips": 291,
+    "source_at": "2026-12-24T01:56:00.101025+00:00",
+    "last_probe_utc": "2026-12-24T01:55:00.867656+00:00",
+    "km_exact_trips": 267,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 141,
-    "probes": 74,
-    "last_probe_utc": "2026-12-24T01:51:04.126931+00:00"
+    "probes": 75,
+    "last_probe_utc": "2026-12-24T01:56:00.349768+00:00"
   }
 }
