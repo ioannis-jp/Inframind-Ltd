@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-24T06:01:20.715295+00:00",
-  "cyprus_local_time": "2026-12-24T08:01:20+02:00",
+  "generated_at_utc": "2026-12-24T06:06:00.967360+00:00",
+  "cyprus_local_time": "2026-12-24T08:06:00+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1579,
-    "km": 33418.0,
+    "trips": 1575,
+    "km": 33366.8,
     "stops": 4885,
     "operators": 6,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 391,
-    "vehicles_estimate": 439,
+    "vehicles_estimate": 430,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 28880,
-    "window_end_cyprus_seconds": 50480
+    "window_start_cyprus_seconds": 29160,
+    "window_end_cyprus_seconds": 50760
   },
   "observed_last_6h": {
-    "trips": 473,
-    "km": 701.5,
-    "stops": 3395,
+    "trips": 505,
+    "km": 745.5,
+    "stops": 3520,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 206,
-    "stop_arrivals_last_hour": 5562,
-    "stop_arrivals_vehicles_last_hour": 193,
+    "vehicles_in_motion": 211,
+    "stop_arrivals_last_hour": 5733,
+    "stop_arrivals_vehicles_last_hour": 200,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-24T06:00:00.36908+00:00",
-    "last_probe_utc": "2026-12-24T05:59:00.915538+00:00",
-    "km_exact_trips": 56,
+    "source_at": "2026-12-24T06:06:00.11487+00:00",
+    "last_probe_utc": "2026-12-24T06:05:01.410024+00:00",
+    "km_exact_trips": 61,
     "km_estimated_trips": 0,
-    "km_unmatched_trips": 417
+    "km_unmatched_trips": 444
   },
   "control": {
-    "vehicles": 211,
+    "vehicles": 215,
     "probes": 74,
-    "last_probe_utc": "2026-12-24T06:01:19.994714+00:00"
+    "last_probe_utc": "2026-12-24T06:06:00.082796+00:00"
   }
 }
