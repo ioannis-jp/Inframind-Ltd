@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-25T17:41:03.277736+00:00",
-  "cyprus_local_time": "2026-12-25T19:41:03+02:00",
+  "generated_at_utc": "2026-12-25T17:46:01.695312+00:00",
+  "cyprus_local_time": "2026-12-25T19:46:01+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 441,
-    "km": 7890.2,
+    "trips": 434,
+    "km": 7828.7,
     "stops": 2621,
     "operators": 6,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 147,
-    "vehicles_estimate": 197,
+    "vehicles_estimate": 202,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 70862,
-    "window_end_cyprus_seconds": 92462
+    "window_start_cyprus_seconds": 71161,
+    "window_end_cyprus_seconds": 92761
   },
   "observed_last_6h": {
-    "trips": 1318,
-    "km": 25314.0,
-    "stops": 4312,
+    "trips": 1305,
+    "km": 25258.4,
+    "stops": 4309,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 295,
-    "stop_arrivals_last_hour": 4516,
-    "stop_arrivals_vehicles_last_hour": 159,
+    "vehicles_in_motion": 292,
+    "stop_arrivals_last_hour": 4393,
+    "stop_arrivals_vehicles_last_hour": 157,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-25T17:40:00.128473+00:00",
-    "last_probe_utc": "2026-12-25T17:39:00.931164+00:00",
-    "km_exact_trips": 1318,
+    "source_at": "2026-12-25T17:46:00.130151+00:00",
+    "last_probe_utc": "2026-12-25T17:45:01.213639+00:00",
+    "km_exact_trips": 1305,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 295,
-    "probes": 73,
-    "last_probe_utc": "2026-12-25T17:41:02.404510+00:00"
+    "vehicles": 291,
+    "probes": 72,
+    "last_probe_utc": "2026-12-25T17:46:00.963632+00:00"
   }
 }
