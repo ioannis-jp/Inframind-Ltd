@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-25T06:51:01.901989+00:00",
-  "cyprus_local_time": "2026-12-25T08:51:01+02:00",
+  "generated_at_utc": "2026-12-25T06:56:02.727072+00:00",
+  "cyprus_local_time": "2026-12-25T08:56:02+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
     "trips": 1261,
-    "km": 26423.7,
+    "km": 26391.6,
     "stops": 4413,
     "operators": 6,
     "operators_list": [
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 323,
-    "vehicles_estimate": 355,
+    "routes": 324,
+    "vehicles_estimate": 352,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 31861,
-    "window_end_cyprus_seconds": 53461
+    "window_start_cyprus_seconds": 32161,
+    "window_end_cyprus_seconds": 53761
   },
   "observed_last_6h": {
-    "trips": 587,
-    "km": 9481.4,
-    "stops": 3654,
+    "trips": 609,
+    "km": 9882.3,
+    "stops": 3732,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 199,
-    "stop_arrivals_last_hour": 6145,
-    "stop_arrivals_vehicles_last_hour": 193,
+    "vehicles_in_motion": 200,
+    "stop_arrivals_last_hour": 6215,
+    "stop_arrivals_vehicles_last_hour": 194,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-25T06:50:00.174472+00:00",
-    "last_probe_utc": "2026-12-25T06:49:01.023093+00:00",
-    "km_exact_trips": 587,
+    "source_at": "2026-12-25T06:56:00.145587+00:00",
+    "last_probe_utc": "2026-12-25T06:55:01.724293+00:00",
+    "km_exact_trips": 609,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 199,
+    "vehicles": 202,
     "probes": 73,
-    "last_probe_utc": "2026-12-25T06:51:01.009213+00:00"
+    "last_probe_utc": "2026-12-25T06:56:01.927923+00:00"
   }
 }
