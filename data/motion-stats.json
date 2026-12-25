@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-25T13:01:25.712748+00:00",
-  "cyprus_local_time": "2026-12-25T15:01:25+02:00",
+  "generated_at_utc": "2026-12-25T13:06:01.631173+00:00",
+  "cyprus_local_time": "2026-12-25T15:06:01+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1154,
-    "km": 24293.2,
+    "trips": 1148,
+    "km": 24226.6,
     "stops": 4286,
     "operators": 6,
     "operators_list": [
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 310,
-    "vehicles_estimate": 368,
+    "routes": 311,
+    "vehicles_estimate": 361,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 54084,
-    "window_end_cyprus_seconds": 75684
+    "window_start_cyprus_seconds": 54360,
+    "window_end_cyprus_seconds": 75960
   },
   "observed_last_6h": {
-    "trips": 1347,
-    "km": 24405.5,
-    "stops": 4338,
+    "trips": 1373,
+    "km": 24342.6,
+    "stops": 4339,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,21 +38,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 289,
-    "stop_arrivals_last_hour": 5477,
-    "stop_arrivals_vehicles_last_hour": 227,
+    "stop_arrivals_last_hour": 5512,
+    "stop_arrivals_vehicles_last_hour": 234,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-25T13:00:00.545724+00:00",
-    "last_probe_utc": "2026-12-25T12:59:01.070079+00:00",
-    "km_exact_trips": 1347,
+    "source_at": "2026-12-25T13:06:00.17196+00:00",
+    "last_probe_utc": "2026-12-25T13:05:01.697799+00:00",
+    "km_exact_trips": 1373,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 292,
-    "probes": 73,
-    "last_probe_utc": "2026-12-25T13:01:24.658537+00:00"
+    "vehicles": 293,
+    "probes": 74,
+    "last_probe_utc": "2026-12-25T13:06:00.836164+00:00"
   }
 }
