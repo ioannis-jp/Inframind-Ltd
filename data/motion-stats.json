@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-25T12:51:03.365419+00:00",
-  "cyprus_local_time": "2026-12-25T14:51:03+02:00",
+  "generated_at_utc": "2026-12-25T12:56:01.428704+00:00",
+  "cyprus_local_time": "2026-12-25T14:56:01+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1184,
-    "km": 25165.9,
+    "trips": 1178,
+    "km": 25094.4,
     "stops": 4314,
     "operators": 6,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 315,
-    "vehicles_estimate": 382,
+    "vehicles_estimate": 380,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 53462,
-    "window_end_cyprus_seconds": 75062
+    "window_start_cyprus_seconds": 53760,
+    "window_end_cyprus_seconds": 75360
   },
   "observed_last_6h": {
-    "trips": 1347,
-    "km": 24430.6,
-    "stops": 4341,
+    "trips": 1353,
+    "km": 24395.2,
+    "stops": 4339,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 287,
-    "stop_arrivals_last_hour": 5367,
-    "stop_arrivals_vehicles_last_hour": 220,
+    "vehicles_in_motion": 289,
+    "stop_arrivals_last_hour": 5495,
+    "stop_arrivals_vehicles_last_hour": 224,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-25T12:50:00.253179+00:00",
-    "last_probe_utc": "2026-12-25T12:49:00.868485+00:00",
-    "km_exact_trips": 1347,
+    "source_at": "2026-12-25T12:56:00.13494+00:00",
+    "last_probe_utc": "2026-12-25T12:55:00.99512+00:00",
+    "km_exact_trips": 1353,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 289,
-    "probes": 73,
-    "last_probe_utc": "2026-12-25T12:51:02.463700+00:00"
+    "vehicles": 292,
+    "probes": 74,
+    "last_probe_utc": "2026-12-25T12:56:00.655877+00:00"
   }
 }
