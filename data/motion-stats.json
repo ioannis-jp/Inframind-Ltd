@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-25T12:56:01.428704+00:00",
-  "cyprus_local_time": "2026-12-25T14:56:01+02:00",
+  "generated_at_utc": "2026-12-25T13:01:25.712748+00:00",
+  "cyprus_local_time": "2026-12-25T15:01:25+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1178,
-    "km": 25094.4,
-    "stops": 4314,
+    "trips": 1154,
+    "km": 24293.2,
+    "stops": 4286,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 315,
-    "vehicles_estimate": 380,
+    "routes": 310,
+    "vehicles_estimate": 368,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 53760,
-    "window_end_cyprus_seconds": 75360
+    "window_start_cyprus_seconds": 54084,
+    "window_end_cyprus_seconds": 75684
   },
   "observed_last_6h": {
-    "trips": 1353,
-    "km": 24395.2,
-    "stops": 4339,
+    "trips": 1347,
+    "km": 24405.5,
+    "stops": 4338,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,21 +38,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 289,
-    "stop_arrivals_last_hour": 5495,
-    "stop_arrivals_vehicles_last_hour": 224,
+    "stop_arrivals_last_hour": 5477,
+    "stop_arrivals_vehicles_last_hour": 227,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-25T12:56:00.13494+00:00",
-    "last_probe_utc": "2026-12-25T12:55:00.99512+00:00",
-    "km_exact_trips": 1353,
+    "source_at": "2026-12-25T13:00:00.545724+00:00",
+    "last_probe_utc": "2026-12-25T12:59:01.070079+00:00",
+    "km_exact_trips": 1347,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 292,
-    "probes": 74,
-    "last_probe_utc": "2026-12-25T12:56:00.655877+00:00"
+    "probes": 73,
+    "last_probe_utc": "2026-12-25T13:01:24.658537+00:00"
   }
 }
