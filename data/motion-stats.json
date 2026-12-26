@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-26T10:46:21.221365+00:00",
-  "cyprus_local_time": "2026-12-26T12:46:21+02:00",
+  "generated_at_utc": "2026-12-26T10:51:05.681982+00:00",
+  "cyprus_local_time": "2026-12-26T12:51:05+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1325,
-    "km": 29813.8,
+    "trips": 1322,
+    "km": 29772.5,
     "stops": 4515,
     "operators": 6,
     "operators_list": [
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 352,
-    "vehicles_estimate": 385,
+    "routes": 353,
+    "vehicles_estimate": 391,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 45980,
-    "window_end_cyprus_seconds": 67580
+    "window_start_cyprus_seconds": 46264,
+    "window_end_cyprus_seconds": 67864
   },
   "observed_last_6h": {
-    "trips": 1379,
-    "km": 26261.2,
-    "stops": 4415,
+    "trips": 1382,
+    "km": 26339.0,
+    "stops": 4409,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 275,
-    "stop_arrivals_last_hour": 5167,
-    "stop_arrivals_vehicles_last_hour": 217,
+    "vehicles_in_motion": 277,
+    "stop_arrivals_last_hour": 5163,
+    "stop_arrivals_vehicles_last_hour": 218,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-26T10:46:00.149036+00:00",
-    "last_probe_utc": "2026-12-26T10:45:01.375729+00:00",
-    "km_exact_trips": 1379,
+    "source_at": "2026-12-26T10:50:00.201849+00:00",
+    "last_probe_utc": "2026-12-26T10:49:01.016426+00:00",
+    "km_exact_trips": 1382,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 277,
+    "vehicles": 279,
     "probes": 73,
-    "last_probe_utc": "2026-12-26T10:46:20.486165+00:00"
+    "last_probe_utc": "2026-12-26T10:51:04.714123+00:00"
   }
 }
