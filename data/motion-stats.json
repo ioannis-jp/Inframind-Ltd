@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-27T23:36:02.057871+00:00",
-  "cyprus_local_time": "2026-12-28T01:36:02+02:00",
+  "generated_at_utc": "2026-12-27T23:41:00.837822+00:00",
+  "cyprus_local_time": "2026-12-28T01:41:00+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 869,
-    "km": 18930.5,
-    "stops": 4867,
+    "trips": 900,
+    "km": 19517.8,
+    "stops": 4921,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 391,
-    "vehicles_estimate": 538,
+    "routes": 399,
+    "vehicles_estimate": 549,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 5761,
-    "window_end_cyprus_seconds": 27361
+    "window_start_cyprus_seconds": 6060,
+    "window_end_cyprus_seconds": 27660
   },
   "observed_last_6h": {
-    "trips": 547,
-    "km": 11922.4,
-    "stops": 2688,
+    "trips": 537,
+    "km": 11768.6,
+    "stops": 2679,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,22 +38,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 149,
-    "stop_arrivals_last_hour": 431,
+    "vehicles_in_motion": 147,
+    "stop_arrivals_last_hour": 395,
     "stop_arrivals_vehicles_last_hour": 15,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-27T23:36:00.116638+00:00",
-    "last_probe_utc": "2026-12-27T23:35:01.36698+00:00",
-    "km_exact_trips": 547,
+    "source_at": "2026-12-27T23:40:00.156147+00:00",
+    "last_probe_utc": "2026-12-27T23:39:00.891138+00:00",
+    "km_exact_trips": 537,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 151,
-    "probes": 73,
-    "last_probe_utc": "2026-12-27T23:36:01.023645+00:00"
+    "probes": 74,
+    "last_probe_utc": "2026-12-27T23:41:00.032365+00:00"
   }
 }
