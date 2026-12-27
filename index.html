@@ -671,7 +671,6 @@
       color: rgba(255,255,255,0.55);
       line-height: 1.75;
     }
-    .service-more { display:inline-block; margin-top:14px; font-size:15px; line-height:1.5; color:#5fc9c1; text-decoration:underline; text-underline-offset:4px; }
 
     /* ── LIFECYCLE STRIP ── */
     .lifecycle-strip {
@@ -2874,6 +2873,12 @@
       .btn-ghost { margin-left: 0; margin-top: 12px; }
     }
     .nav-links a.nav-portal{border:1px solid currentColor;border-radius:6px;padding:4px 10px}
+    .nav-links a{white-space:nowrap}
+    @media (max-width:1560px){.nav-links{gap:18px}.nav-links a{font-size:11px;letter-spacing:.05em}.nav-right{gap:18px}}
+    @media (max-width:1340px){.nav-links{gap:14px}.nav-links a{font-size:10.5px;letter-spacing:.03em}nav{padding:0 3%}}
+    @media (max-width:1200px){.nav-links{display:none}.hamburger{display:flex}}
+    .mobile-menu{max-height:calc(100dvh - 64px);overflow-y:auto}
+    .mobile-menu a.mm-sub{padding:13px 0 13px 20px;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400}
 </style>
 </head>
 <body>
@@ -2886,6 +2891,7 @@
   <div class="nav-right">
     <ul class="nav-links">
       <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#how" data-i18n="nav.how">How I design</a></li>
       <li><a href="#services" data-i18n="nav.services">Services</a></li>
       <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
       <li><a href="#live-ops" data-i18n="nav.openData">Open Data</a></li>
@@ -2910,6 +2916,9 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" onclick="closeMobile()" data-i18n="nav.about">About</a>
+  <a href="#how" onclick="closeMobile()" data-i18n="nav.how">How I design</a>
+  <a class="mm-sub" href="https://inframind.eu/its-consultant-cyprus" data-i18n="nav.its">ITS consultant in Cyprus</a>
+  <a class="mm-sub" href="https://inframind.gr/exypni-stathmefsi" data-i18n="nav.parking">Smart parking (in Greek)</a>
   <a href="#services" onclick="closeMobile()" data-i18n="nav.services">Services</a>
   <a href="#projects" onclick="closeMobile()" data-i18n="nav.projects">Projects</a>
   <a href="#live-ops" onclick="closeMobile()" data-i18n="nav.openData">Open Data</a>
@@ -3144,6 +3153,33 @@ else{still=true;draw(0)}
   </div>
 </section>
 
+<!-- HOW I DESIGN: the two topic pages -->
+<style>
+#how{background:var(--white)}
+#how .hw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:52px}
+#how .hw a{display:block;background:#050505;color:#fff;text-decoration:none;padding:26px 36px 34px;position:relative;overflow:hidden}
+#how .hw a::before{content:'';position:absolute;top:0;left:0;width:0;height:2px;background:#5fc9c1;transition:width .3s ease}
+#how .hw a:hover::before,#how .hw a:focus-visible::before{width:100%}
+#how .hw a:focus-visible{outline:2px solid #0E7C7B;outline-offset:4px}
+#how canvas{display:block;width:100%;height:270px;margin-bottom:22px}
+#how .hw small{display:block;font-size:15px;line-height:1.4;color:#5fc9c1}
+#how .hw h3{margin:10px 0 0;font-size:clamp(26px,2.5vw,36px);line-height:1.12;font-weight:600;letter-spacing:-.02em;color:#fff}
+#how .hw h3 span{display:block;font-weight:300}
+#how .hw p{margin:16px 0 0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.74)}
+#how .hw em{display:inline-block;margin-top:20px;font-style:normal;font-size:15px;border-bottom:1px solid #5fc9c1;padding-bottom:3px}
+@media(max-width:860px){#how .hw{grid-template-columns:minmax(0,1fr)}#how .hw a{padding:18px 24px 28px}#how canvas{height:210px}}
+</style>
+<section id="how">
+  <p class="section-label reveal" data-i18n="how.label">How I design</p>
+  <h2 class="section-title reveal" data-i18n-html="how.title">From daily use<br><span class="light">to the right choice</span></h2>
+  <p class="section-body reveal" data-i18n="how.body">I start from what people already use. I listen, I connect, and only then do I choose what fits each place.</p>
+  <div class="hw">
+    <a class="reveal" href="https://inframind.eu/its-consultant-cyprus"><canvas class="fig" data-f="unify" aria-hidden="true"></canvas><small data-i18n="how.its.k">ITS consultant in Cyprus</small><h3 data-i18n-html="how.its.h">I design. <span>I don’t sell.</span></h3><p data-i18n="how.its.p">Transport, payments and open data, brought together into one system.</p><em data-i18n="how.its.go">See how I work</em></a>
+    <a class="reveal reveal-d1" href="https://inframind.gr/exypni-stathmefsi"><canvas class="fig" data-f="phone" data-side="park" aria-hidden="true"></canvas><small data-i18n="how.pk.k">Smart parking for municipalities</small><h3 data-i18n-html="how.pk.h">Use comes first. <span>Then the choice.</span></h3><p data-i18n="how.pk.p">After analysis and real use, each area gets what suits it best.</p><em data-i18n="how.pk.go">Read more (in Greek)</em></a>
+  </div>
+</section>
+<script src="/pages/step.js" defer></script>
+
 <!-- SERVICES -->
 <section id="services">
   <p class="section-label reveal" data-i18n="services.label">Services</p>
@@ -3168,13 +3204,11 @@ else{still=true;draw(0)}
       <p class="service-number">01</p>
       <h3 class="service-title" data-i18n="services.s1.title">Intelligent Transport Systems</h3>
       <p class="service-desc" data-i18n="services.s1.desc">Design and implementation of ITS infrastructure — from telematics and real-time data systems to national mobility platforms.</p>
-      <a class="service-more" href="https://inframind.eu/its-consultant-cyprus" data-i18n="services.s1.more">I design, I don’t sell: ITS consultant in Cyprus</a>
     </div>
     <div class="service-card reveal reveal-d1">
       <p class="service-number">02</p>
       <h3 class="service-title" data-i18n="services.s2.title">Smart Mobility & Parking</h3>
       <p class="service-desc" data-i18n="services.s2.desc">End-to-end smart parking systems, interoperability frameworks, and urban mobility solutions with measurable citizen benefit.</p>
-      <a class="service-more" href="https://inframind.gr/exypni-stathmefsi" data-i18n="services.s2.more">First use, then choice: smart parking (in Greek)</a>
     </div>
     <div class="service-card reveal reveal-d2">
       <p class="service-number">03</p>
@@ -3919,6 +3953,20 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
       'meta.description': 'Inframind Ltd — ICT & ITS consultancy. Project management and decisions grounded in data, and in experience from systems citizens use every day.',
       'nav.about': 'About',
       'nav.services': 'Services',
+      'nav.how': 'How I design',
+      'nav.its': 'ITS consultant in Cyprus',
+      'nav.parking': 'Smart parking (in Greek)',
+      'how.label': 'How I design',
+      'how.title': 'From daily use<br><span class="light">to the right choice</span>',
+      'how.body': 'I start from what people already use. I listen, I connect, and only then do I choose what fits each place.',
+      'how.its.k': 'ITS consultant in Cyprus',
+      'how.its.h': 'I design. <span>I don’t sell.</span>',
+      'how.its.p': 'Transport, payments and open data, brought together into one system.',
+      'how.its.go': 'See how I work',
+      'how.pk.k': 'Smart parking for municipalities',
+      'how.pk.h': 'Use comes first. <span>Then the choice.</span>',
+      'how.pk.p': 'After analysis and real use, each area gets what suits it best.',
+      'how.pk.go': 'Read more (in Greek)',
       'nav.projects': 'Projects',
       'nav.openData': 'Open Data',
       'nav.practice': 'In Practice',
@@ -3983,10 +4031,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
       'services.lc.5': 'Go-Live & Real Use',
       'services.s1.title': 'Intelligent Transport Systems',
       'services.s1.desc': 'Design and implementation of ITS infrastructure — from telematics and real-time data systems to national mobility platforms.',
-      'services.s1.more': 'I design, I don’t sell: ITS consultant in Cyprus',
       'services.s2.title': 'Smart Mobility & Parking',
       'services.s2.desc': 'End-to-end smart parking systems, interoperability frameworks, and urban mobility solutions with measurable citizen benefit.',
-      'services.s2.more': 'First use, then choice: smart parking (in Greek)',
       'services.s3.title': 'EMV & Open Loop Payments',
       'services.s3.desc': 'ABT, fintech integration in transport, and open loop payment orchestration for public transit networks.',
       'services.s4.title': 'Technical Studies & Specifications',
@@ -4137,6 +4183,20 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
       'meta.description': 'Inframind Ltd — Συμβουλευτική ICT & ITS. Διαχείριση έργων και αποφάσεις με βάση τα δεδομένα και την εμπειρία από συστήματα που οι πολίτες χρησιμοποιούν κάθε μέρα.',
       'nav.about': 'Σχετικά',
       'nav.services': 'Υπηρεσίες',
+      'nav.how': 'Πώς σχεδιάζω',
+      'nav.its': 'ITS consultant (στα αγγλικά)',
+      'nav.parking': 'Έξυπνη στάθμευση',
+      'how.label': 'Πώς σχεδιάζω',
+      'how.title': 'Από την καθημερινή χρήση<br><span class="light">στη σωστή επιλογή</span>',
+      'how.body': 'Ξεκινώ από αυτό που ήδη χρησιμοποιεί ο κόσμος. Ακούω, ενοποιώ, και μετά επιλέγω αυτό που ταιριάζει σε κάθε περιοχή.',
+      'how.its.k': 'ITS consultant in Cyprus',
+      'how.its.h': 'Σχεδιάζω. <span>Δεν πουλώ.</span>',
+      'how.its.p': 'Μεταφορές, πληρωμές και ανοιχτά δεδομένα, ενωμένα σε ένα σύστημα.',
+      'how.its.go': 'Δείτε πώς δουλεύω (στα αγγλικά)',
+      'how.pk.k': 'Έξυπνη στάθμευση για δήμους',
+      'how.pk.h': 'Πρώτα η χρήση. <span>Μετά η επιλογή.</span>',
+      'how.pk.p': 'Μετά από ανάλυση και πραγματική χρήση, κάθε περιοχή παίρνει αυτό που της ταιριάζει.',
+      'how.pk.go': 'Δείτε τη σελίδα',
       'nav.projects': 'Έργα',
       'nav.openData': 'Δεδομένα',
       'nav.practice': 'Στην Πράξη',
@@ -4201,10 +4261,8 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var k=0,n=T[L].ph[0]
       'services.lc.5': 'Έναρξη & Πραγματική Χρήση',
       'services.s1.title': 'Ευφυή Συστήματα Μεταφορών',
       'services.s1.desc': 'Σχεδιασμός και υλοποίηση υποδομών ITS — από τηλεματική και συστήματα δεδομένων πραγματικού χρόνου έως εθνικές πλατφόρμες κινητικότητας.',
-      'services.s1.more': 'Σχεδιάζω, δεν πουλώ: ITS consultant in Cyprus (στα αγγλικά)',
       'services.s2.title': 'Smart Mobility & Στάθμευση',
       'services.s2.desc': 'Ολοκληρωμένα συστήματα έξυπνης στάθμευσης, πλαίσια διαλειτουργικότητας και λύσεις αστικής κινητικότητας με μετρήσιμο όφελος για τον πολίτη.',
-      'services.s2.more': 'Πρώτα η χρήση, μετά η επιλογή: έξυπνη στάθμευση για δήμους',
       'services.s3.title': 'EMV & Open Loop Πληρωμές',
       'services.s3.desc': 'ABT, ενσωμάτωση fintech στις μεταφορές και ενορχήστρωση πληρωμών open loop για δίκτυα δημόσιων συγκοινωνιών.',
       'services.s4.title': 'Τεχνικές Μελέτες & Προδιαγραφές',

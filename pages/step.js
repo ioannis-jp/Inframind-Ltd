@@ -1,6 +1,6 @@
 // Ένα υλικό για όλη τη σελίδα: κουκκίδες που γίνονται εικόνα, repo που τις ενώνει, δρόμος που τις φέρνει στον πολίτη.
 {
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const home=document.getElementById('how'),$=s=>document.querySelector(s),$$=s=>[...(home||document).querySelectorAll(s)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const C=v=>Math.max(0,Math.min(1,v)),E=v=>(v=C(v))<.5?4*v*v*v:1-(-2*v+2)**3/2,TEAL='#5fc9c1',MONO="'JetBrains Mono',Menlo,monospace";
 const hx=n=>{let s='';while(s.length<n)s+=(Math.random()*16|0).toString(16);return s};
 const HX=Array.from({length:40},()=>hx(4));
@@ -40,6 +40,7 @@ $$('.fig').forEach(el=>{const f=F[el.dataset.f],P=sample(f,el);
     for(const p of P){const e=E(t/1.7-p.d*.45),b=(1-e)*p.m,v=f.l(p,Math.max(0,t-1.6));const r=1.5*k*(v[4]||1)*(.72+.28*v[0]);x.globalAlpha=(.15+.85*v[0])*C(t*2.5);x.fillStyle=v[1]?TEAL:'#e6ecee';
       x.fillRect(ox+(p.x+(v[2]||0)*e+Math.cos(p.a+(1-e)*1.4)*b)*k-r,oy+(p.y+(v[3]||0)*e+Math.sin(p.a+(1-e)*1.4)*b*.7)*k-r,2*r,2*r)}x.globalAlpha=1})});
 
+if(!home){
 // ── το repo ──
 const li=$$('.log li');
 function graph(){
@@ -101,5 +102,6 @@ const day=$('.day');if(day){const it=[...day.querySelectorAll('div')],lab=it.map
 $$('.facts canvas').forEach((c,n)=>{let M,cw,rows=24,cols;scene(c,o=>{cw=o.h/(rows+3);cols=Math.floor(o.w/cw)-2;const q=document.createElement('canvas');q.width=cols;q.height=rows;const g=q.getContext('2d',{willReadFrequently:true});g.fillStyle='#fff';g.font=`600 ${Math.min(24,cols/c.dataset.n.length*1.5)}px Inter,Arial,sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(c.dataset.n,cols/2,rows/2+1);const a=g.getImageData(0,0,cols,rows).data;M=[];for(let i=0;i<cols*rows;i++)M.push(a[i*4+3]/255)},
   o=>{const x=o.x,t=still?5:(o.t+n*-.35),c0=t%9,sh=Math.round((1-E(c0/1.6))*rows)+Math.round(E((c0-8.2)/.8)*-rows);x.clearRect(0,0,o.w,o.h);const ox=(o.w-cols*cw)/2,oy=(o.h-rows*cw)/2;
     for(let r=0;r<rows;r++)for(let i=0;i<cols;i++){const s=r-sh,on=t>0&&s>=0&&s<rows?M[s*cols+i]:0;x.fillStyle=on>.35?`rgba(127,233,224,${Math.min(1,on+.2)*(.9+.1*Math.sin(t*9+r))})`:'rgba(95,201,193,.13)';x.beginPath();x.arc(ox+(i+.5)*cw,oy+(r+.5)*cw,cw*.36,0,6.3);x.fill()}})});
+}
 self.stepScenes=scenes;
 }

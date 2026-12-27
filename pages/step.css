@@ -37,3 +37,8 @@ footer{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;pa
 .log{padding-top:10px}.log li{display:block;padding:24px 74px 24px 0}.fig{height:200px;margin-top:14px}}
 @media(max-width:760px){header{padding-right:16px}header img{height:64px;margin:-12px 0 -12px -10px}nav{gap:16px}nav a{font-size:14px}
 .now{padding:60px 0}.day{margin-top:30px;grid-template-columns:minmax(0,1fr);gap:64px;padding:44px var(--g) 20px 104px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts canvas{height:92px}.end{padding-block:60px}}
+/* σύνδεση με την άλλη σελίδα και την αρχική */
+.next{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:center;padding:56px var(--g) 64px;border-top:1px solid rgba(255,255,255,.14)}
+.next small{font-size:15px;color:var(--teal)}.next h2{margin-top:8px;font-size:clamp(27px,3vw,40px)}.next h2 a{text-decoration:none}.next h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.next h2 span{display:block}
+.next p{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:26px}.next p a{padding:12px 0;text-decoration:none;border-bottom:1px solid var(--teal)}
+@media(max-width:760px){.next{grid-template-columns:minmax(0,1fr)}.next .fig{order:-1;margin:0}nav .wide{display:none}}
