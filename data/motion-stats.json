@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-27T06:35:57.905337+00:00",
-  "cyprus_local_time": "2026-12-27T08:35:57+02:00",
+  "generated_at_utc": "2026-12-27T06:41:02.723604+00:00",
+  "cyprus_local_time": "2026-12-27T08:41:02+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1302,
-    "km": 28640.7,
-    "stops": 4426,
+    "trips": 1299,
+    "km": 28635.1,
+    "stops": 4423,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 329,
-    "vehicles_estimate": 366,
+    "routes": 327,
+    "vehicles_estimate": 361,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 30957,
-    "window_end_cyprus_seconds": 52557
+    "window_start_cyprus_seconds": 31261,
+    "window_end_cyprus_seconds": 52861
   },
   "observed_last_6h": {
-    "trips": 539,
-    "km": 8708.5,
-    "stops": 3441,
+    "trips": 554,
+    "km": 9174.9,
+    "stops": 3493,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 204,
-    "stop_arrivals_last_hour": 6030,
+    "vehicles_in_motion": 205,
+    "stop_arrivals_last_hour": 6108,
     "stop_arrivals_vehicles_last_hour": 196,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-27T06:34:00.119186+00:00",
-    "last_probe_utc": "2026-12-27T06:33:00.86954+00:00",
-    "km_exact_trips": 539,
+    "source_at": "2026-12-27T06:40:00.161984+00:00",
+    "last_probe_utc": "2026-12-27T06:39:00.996807+00:00",
+    "km_exact_trips": 554,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 204,
+    "vehicles": 205,
     "probes": 73,
-    "last_probe_utc": "2026-12-27T06:35:57.210452+00:00"
+    "last_probe_utc": "2026-12-27T06:41:01.723188+00:00"
   }
 }
