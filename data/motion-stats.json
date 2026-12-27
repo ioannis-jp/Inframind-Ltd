@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-27T12:41:12.600244+00:00",
-  "cyprus_local_time": "2026-12-27T14:41:12+02:00",
+  "generated_at_utc": "2026-12-27T12:46:04.919451+00:00",
+  "cyprus_local_time": "2026-12-27T14:46:04+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1215,
-    "km": 26755.5,
-    "stops": 4352,
+    "trips": 1206,
+    "km": 26532.8,
+    "stops": 4338,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,16 +17,16 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 322,
-    "vehicles_estimate": 377,
+    "routes": 321,
+    "vehicles_estimate": 385,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 52871,
-    "window_end_cyprus_seconds": 74471
+    "window_start_cyprus_seconds": 53163,
+    "window_end_cyprus_seconds": 74763
   },
   "observed_last_6h": {
-    "trips": 1449,
-    "km": 26497.2,
+    "trips": 1440,
+    "km": 26429.0,
     "stops": 4343,
     "operators": 6,
     "operators_list": [
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 303,
-    "stop_arrivals_last_hour": 5513,
-    "stop_arrivals_vehicles_last_hour": 245,
+    "vehicles_in_motion": 302,
+    "stop_arrivals_last_hour": 5575,
+    "stop_arrivals_vehicles_last_hour": 244,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-27T12:40:00.182403+00:00",
-    "last_probe_utc": "2026-12-27T12:39:00.924676+00:00",
-    "km_exact_trips": 1449,
+    "source_at": "2026-12-27T12:46:00.145065+00:00",
+    "last_probe_utc": "2026-12-27T12:45:01.120637+00:00",
+    "km_exact_trips": 1440,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 303,
     "probes": 73,
-    "last_probe_utc": "2026-12-27T12:41:11.540004+00:00"
+    "last_probe_utc": "2026-12-27T12:46:03.876054+00:00"
   }
 }
