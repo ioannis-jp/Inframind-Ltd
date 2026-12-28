@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-28T04:56:01.351334+00:00",
-  "cyprus_local_time": "2026-12-28T06:56:01+02:00",
+  "generated_at_utc": "2026-12-28T05:01:08.276412+00:00",
+  "cyprus_local_time": "2026-12-28T07:01:08+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 2073,
-    "km": 42209.0,
-    "stops": 5142,
+    "trips": 2080,
+    "km": 42512.9,
+    "stops": 5141,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 461,
-    "vehicles_estimate": 569,
+    "routes": 460,
+    "vehicles_estimate": 576,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 24960,
-    "window_end_cyprus_seconds": 46560
+    "window_start_cyprus_seconds": 25267,
+    "window_end_cyprus_seconds": 46867
   },
   "observed_last_6h": {
-    "trips": 658,
-    "km": 8198.1,
-    "stops": 4155,
+    "trips": 676,
+    "km": 8503.2,
+    "stops": 4222,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 326,
-    "stop_arrivals_last_hour": 9293,
-    "stop_arrivals_vehicles_last_hour": 316,
+    "vehicles_in_motion": 330,
+    "stop_arrivals_last_hour": 9501,
+    "stop_arrivals_vehicles_last_hour": 322,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-28T04:56:00.074975+00:00",
-    "last_probe_utc": "2026-12-28T04:55:00.728529+00:00",
-    "km_exact_trips": 628,
+    "source_at": "2026-12-28T05:00:00.463914+00:00",
+    "last_probe_utc": "2026-12-28T04:59:00.920823+00:00",
+    "km_exact_trips": 642,
     "km_estimated_trips": 0,
-    "km_unmatched_trips": 30
+    "km_unmatched_trips": 34
   },
   "control": {
-    "vehicles": 332,
+    "vehicles": 338,
     "probes": 73,
-    "last_probe_utc": "2026-12-28T04:56:00.593772+00:00"
+    "last_probe_utc": "2026-12-28T05:01:07.419633+00:00"
   }
 }
