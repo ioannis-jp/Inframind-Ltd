@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-28T02:26:16.917081+00:00",
-  "cyprus_local_time": "2026-12-28T04:26:16+02:00",
+  "generated_at_utc": "2026-12-28T02:31:05.639405+00:00",
+  "cyprus_local_time": "2026-12-28T04:31:05+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1851,
-    "km": 38787.2,
+    "trips": 1906,
+    "km": 40305.3,
     "stops": 5207,
     "operators": 7,
     "operators_list": [
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 502,
-    "vehicles_estimate": 569,
+    "routes": 505,
+    "vehicles_estimate": 576,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 15975,
-    "window_end_cyprus_seconds": 37575
+    "window_start_cyprus_seconds": 16264,
+    "window_end_cyprus_seconds": 37864
   },
   "observed_last_6h": {
-    "trips": 155,
-    "km": 3222.1,
-    "stops": 1016,
+    "trips": 147,
+    "km": 3030.3,
+    "stops": 960,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,22 +38,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 70,
-    "stop_arrivals_last_hour": 3,
-    "stop_arrivals_vehicles_last_hour": 1,
+    "vehicles_in_motion": 65,
+    "stop_arrivals_last_hour": 7,
+    "stop_arrivals_vehicles_last_hour": 2,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-28T02:26:00.077839+00:00",
-    "last_probe_utc": "2026-12-28T02:25:01.862853+00:00",
-    "km_exact_trips": 155,
+    "source_at": "2026-12-28T02:30:00.197514+00:00",
+    "last_probe_utc": "2026-12-28T02:29:00.989692+00:00",
+    "km_exact_trips": 147,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 75,
+    "vehicles": 71,
     "probes": 73,
-    "last_probe_utc": "2026-12-28T02:26:15.870613+00:00"
+    "last_probe_utc": "2026-12-28T02:31:04.594893+00:00"
   }
 }
