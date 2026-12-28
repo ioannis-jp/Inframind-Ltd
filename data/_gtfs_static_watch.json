@@ -2,70 +2,70 @@
  "schema": "v1.0-gtfs-static-watch",
  "agencies": {
   "2": {
-   "local_feed_version": "ΟΣΥΠΑ20261227062407",
-   "local_feed_date": "20261227",
-   "last_probe_utc": "2026-12-28T05:21:04+00:00",
+   "local_feed_version": "ΟΣΥΠΑ20261228065505",
+   "local_feed_date": "20261228",
+   "last_probe_utc": "2026-12-28T05:46:00+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-28T05:21:04+00:00",
+   "last_get_utc": "2026-12-28T05:46:00+00:00",
    "validators": {
-    "length": "1220051"
+    "length": "1220052"
    },
-   "refreshed_utc": "2026-12-27T05:46:10+00:00"
+   "refreshed_utc": "2026-12-28T05:46:00+00:00"
   },
   "4": {
-   "local_feed_version": "ΟΣΕΑ20261227062407",
-   "local_feed_date": "20261227",
-   "last_probe_utc": "2026-12-28T05:21:04+00:00",
+   "local_feed_version": "ΟΣΕΑ20261228065505",
+   "local_feed_date": "20261228",
+   "last_probe_utc": "2026-12-28T05:46:00+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-28T05:21:04+00:00",
+   "last_get_utc": "2026-12-28T05:46:00+00:00",
    "validators": {
-    "length": "1146507"
+    "length": "1039545"
    },
-   "refreshed_utc": "2026-12-27T05:46:10+00:00"
+   "refreshed_utc": "2026-12-28T05:46:00+00:00"
   },
   "5": {
-   "local_feed_version": "INTERCITY20261227062407",
-   "local_feed_date": "20261227",
-   "last_probe_utc": "2026-12-28T05:21:04+00:00",
+   "local_feed_version": "INTERCITY20261228065505",
+   "local_feed_date": "20261228",
+   "last_probe_utc": "2026-12-28T05:46:00+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-28T05:21:04+00:00",
+   "last_get_utc": "2026-12-28T05:46:00+00:00",
    "validators": {
-    "length": "1155736"
+    "length": "1163077"
    },
-   "refreshed_utc": "2026-12-27T05:46:10+00:00"
+   "refreshed_utc": "2026-12-28T05:46:00+00:00"
   },
   "6": {
-   "local_feed_version": "ΕΜΕΛ20261227062407",
-   "local_feed_date": "20261227",
-   "last_probe_utc": "2026-12-28T05:21:04+00:00",
+   "local_feed_version": "ΕΜΕΛ20261228065505",
+   "local_feed_date": "20261228",
+   "last_probe_utc": "2026-12-28T05:46:00+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-28T05:21:04+00:00",
+   "last_get_utc": "2026-12-28T05:46:00+00:00",
    "validators": {
-    "length": "3143470"
+    "length": "3011094"
    },
-   "refreshed_utc": "2026-12-27T05:46:10+00:00"
+   "refreshed_utc": "2026-12-28T05:46:00+00:00"
   },
   "9": {
-   "local_feed_version": "NPT20261227062407",
-   "local_feed_date": "20261227",
-   "last_probe_utc": "2026-12-28T05:21:04+00:00",
+   "local_feed_version": "NPT20261228065505",
+   "local_feed_date": "20261228",
+   "last_probe_utc": "2026-12-28T05:46:00+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-28T05:21:04+00:00",
+   "last_get_utc": "2026-12-28T05:46:00+00:00",
    "validators": {
-    "length": "7260396"
+    "length": "7060344"
    },
-   "refreshed_utc": "2026-12-27T05:46:10+00:00"
+   "refreshed_utc": "2026-12-28T05:46:00+00:00"
   },
   "10": {
-   "local_feed_version": "LPT20261227062407",
-   "local_feed_date": "20261227",
-   "last_probe_utc": "2026-12-28T05:21:04+00:00",
+   "local_feed_version": "LPT20261228065505",
+   "local_feed_date": "20261228",
+   "last_probe_utc": "2026-12-28T05:46:00+00:00",
    "strong_validators": false,
-   "last_get_utc": "2026-12-28T05:21:04+00:00",
+   "last_get_utc": "2026-12-28T05:46:00+00:00",
    "validators": {
-    "length": "2771273"
+    "length": "2687203"
    },
-   "refreshed_utc": "2026-12-27T05:46:10+00:00"
+   "refreshed_utc": "2026-12-28T05:46:00+00:00"
   },
   "11": {
    "local_feed_version": "PAME_EXPRESS20261227062407",
@@ -1369,125 +1369,62 @@
     "held_before_probe": true
    },
    "2": {
-    "probes": 15,
+    "probes": 16,
     "first_probe_utc": "2026-12-28T00:01:01+00:00",
     "last_old_utc": "2026-12-28T05:21:04+00:00",
     "old_feed_version": "ΟΣΥΠΑ20261227062407",
-    "last_result": "same build"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-28T05:46:00+00:00",
+    "feed_version": "ΟΣΥΠΑ20261228065505"
    },
    "4": {
-    "probes": 15,
+    "probes": 16,
     "first_probe_utc": "2026-12-28T00:01:01+00:00",
     "last_old_utc": "2026-12-28T05:21:04+00:00",
     "old_feed_version": "ΟΣΕΑ20261227062407",
-    "last_result": "same build"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-28T05:46:00+00:00",
+    "feed_version": "ΟΣΕΑ20261228065505"
    },
    "5": {
-    "probes": 15,
+    "probes": 16,
     "first_probe_utc": "2026-12-28T00:01:01+00:00",
     "last_old_utc": "2026-12-28T05:21:04+00:00",
     "old_feed_version": "INTERCITY20261227062407",
-    "last_result": "same build"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-28T05:46:00+00:00",
+    "feed_version": "INTERCITY20261228065505"
    },
    "6": {
-    "probes": 15,
+    "probes": 16,
     "first_probe_utc": "2026-12-28T00:01:01+00:00",
     "last_old_utc": "2026-12-28T05:21:04+00:00",
     "old_feed_version": "ΕΜΕΛ20261227062407",
-    "last_result": "same build"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-28T05:46:00+00:00",
+    "feed_version": "ΕΜΕΛ20261228065505"
    },
    "9": {
-    "probes": 15,
+    "probes": 16,
     "first_probe_utc": "2026-12-28T00:01:01+00:00",
     "last_old_utc": "2026-12-28T05:21:04+00:00",
     "old_feed_version": "NPT20261227062407",
-    "last_result": "same build"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-28T05:46:00+00:00",
+    "feed_version": "NPT20261228065505"
    },
    "10": {
-    "probes": 15,
+    "probes": 16,
     "first_probe_utc": "2026-12-28T00:01:01+00:00",
     "last_old_utc": "2026-12-28T05:21:04+00:00",
     "old_feed_version": "LPT20261227062407",
-    "last_result": "same build"
+    "last_result": "new build",
+    "new_seen_utc": "2026-12-28T05:46:00+00:00",
+    "feed_version": "LPT20261228065505"
    }
   }
  },
  "log": [
-  {
-   "ts_utc": "2026-12-23T02:40:21+00:00",
-   "ag": "9",
-   "local_feed_version": "NPT20261222055746",
-   "head_status": 200,
-   "head": {
-    "length": "6234917"
-   },
-   "result": "unchanged (head)"
-  },
-  {
-   "ts_utc": "2026-12-23T02:40:21+00:00",
-   "ag": "10",
-   "local_feed_version": "LPT20261222055746",
-   "head_status": 200,
-   "head": {
-    "length": "2428357"
-   },
-   "result": "unchanged (head)"
-  },
-  {
-   "ts_utc": "2026-12-23T02:40:21+00:00",
-   "ag": "11",
-   "local_feed_version": "PAME_EXPRESS20261222055746",
-   "head_status": 200,
-   "head": {
-    "length": "18111"
-   },
-   "result": "unchanged (head)"
-  },
-  {
-   "ts_utc": "2026-12-23T03:05:26+00:00",
-   "ag": "2",
-   "local_feed_version": "ΟΣΥΠΑ20261222055746",
-   "head_status": 200,
-   "head": {
-    "length": "1110622"
-   },
-   "remote_feed_version": "ΟΣΥΠΑ20261222055746",
-   "remote_feed_date": "20261222",
-   "get": {
-    "length": "1110622"
-   },
-   "result": "same build"
-  },
-  {
-   "ts_utc": "2026-12-23T03:05:26+00:00",
-   "ag": "4",
-   "local_feed_version": "ΟΣΕΑ20261222055746",
-   "head_status": 200,
-   "head": {
-    "length": "1040917"
-   },
-   "remote_feed_version": "ΟΣΕΑ20261222055746",
-   "remote_feed_date": "20261222",
-   "get": {
-    "length": "1040917"
-   },
-   "result": "same build"
-  },
-  {
-   "ts_utc": "2026-12-23T03:05:26+00:00",
-   "ag": "5",
-   "local_feed_version": "INTERCITY20261222055746",
-   "head_status": 200,
-   "head": {
-    "length": "1162988"
-   },
-   "remote_feed_version": "INTERCITY20261222055746",
-   "remote_feed_date": "20261222",
-   "get": {
-    "length": "1162988"
-   },
-   "result": "same build"
-  },
   {
    "ts_utc": "2026-12-23T03:05:26+00:00",
    "ag": "6",
@@ -9062,8 +8999,98 @@
     "length": "2771273"
    },
    "result": "same build"
+  },
+  {
+   "ts_utc": "2026-12-28T05:46:00+00:00",
+   "ag": "2",
+   "local_feed_version": "ΟΣΥΠΑ20261227062407",
+   "head_status": 200,
+   "head": {
+    "length": "1220052"
+   },
+   "remote_feed_version": "ΟΣΥΠΑ20261228065505",
+   "remote_feed_date": "20261228",
+   "get": {
+    "length": "1220052"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-28T05:46:00+00:00",
+   "ag": "4",
+   "local_feed_version": "ΟΣΕΑ20261227062407",
+   "head_status": 200,
+   "head": {
+    "length": "1039545"
+   },
+   "remote_feed_version": "ΟΣΕΑ20261228065505",
+   "remote_feed_date": "20261228",
+   "get": {
+    "length": "1039545"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-28T05:46:00+00:00",
+   "ag": "5",
+   "local_feed_version": "INTERCITY20261227062407",
+   "head_status": 200,
+   "head": {
+    "length": "1163077"
+   },
+   "remote_feed_version": "INTERCITY20261228065505",
+   "remote_feed_date": "20261228",
+   "get": {
+    "length": "1163077"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-28T05:46:00+00:00",
+   "ag": "6",
+   "local_feed_version": "ΕΜΕΛ20261227062407",
+   "head_status": 200,
+   "head": {
+    "length": "3011094"
+   },
+   "remote_feed_version": "ΕΜΕΛ20261228065505",
+   "remote_feed_date": "20261228",
+   "get": {
+    "length": "3011094"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-28T05:46:00+00:00",
+   "ag": "9",
+   "local_feed_version": "NPT20261227062407",
+   "head_status": 200,
+   "head": {
+    "length": "7060344"
+   },
+   "remote_feed_version": "NPT20261228065505",
+   "remote_feed_date": "20261228",
+   "get": {
+    "length": "7060344"
+   },
+   "result": "new build"
+  },
+  {
+   "ts_utc": "2026-12-28T05:46:00+00:00",
+   "ag": "10",
+   "local_feed_version": "LPT20261227062407",
+   "head_status": 200,
+   "head": {
+    "length": "2687203"
+   },
+   "remote_feed_version": "LPT20261228065505",
+   "remote_feed_date": "20261228",
+   "get": {
+    "length": "2687203"
+   },
+   "result": "new build"
   }
  ],
  "note": "Every probe of the MOTION open-data portal for the daily GTFS static bundles. days[YYYY-MM-DD][agency].new_seen_utc = first probe that found that day's build; last_old_utc = last probe that still found the previous build. The build appeared between the two (UTC).",
- "updated_utc": "2026-12-28T05:21:18.514532+00:00"
+ "updated_utc": "2026-12-28T05:46:15.300195+00:00"
 }
