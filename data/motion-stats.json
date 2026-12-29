@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-29T11:46:24.909149+00:00",
-  "cyprus_local_time": "2026-12-29T13:46:24+02:00",
+  "generated_at_utc": "2026-12-29T11:51:10.998509+00:00",
+  "cyprus_local_time": "2026-12-29T13:51:10+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 2049,
-    "km": 42298.4,
-    "stops": 5149,
+    "trips": 2045,
+    "km": 42182.9,
+    "stops": 5142,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 463,
-    "vehicles_estimate": 606,
+    "routes": 460,
+    "vehicles_estimate": 614,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 49583,
-    "window_end_cyprus_seconds": 71183
+    "window_start_cyprus_seconds": 49870,
+    "window_end_cyprus_seconds": 71470
   },
   "observed_last_6h": {
-    "trips": 2353,
-    "km": 40221.8,
-    "stops": 5072,
+    "trips": 2345,
+    "km": 40239.9,
+    "stops": 5074,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -40,21 +40,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 467,
-    "stop_arrivals_last_hour": 8696,
-    "stop_arrivals_vehicles_last_hour": 402,
+    "stop_arrivals_last_hour": 8724,
+    "stop_arrivals_vehicles_last_hour": 405,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-29T11:46:00.120857+00:00",
-    "last_probe_utc": "2026-12-29T11:45:01.276288+00:00",
-    "km_exact_trips": 2353,
+    "source_at": "2026-12-29T11:50:00.238534+00:00",
+    "last_probe_utc": "2026-12-29T11:49:00.668939+00:00",
+    "km_exact_trips": 2345,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 468,
+    "vehicles": 471,
     "probes": 73,
-    "last_probe_utc": "2026-12-29T11:46:23.795566+00:00"
+    "last_probe_utc": "2026-12-29T11:51:10.110143+00:00"
   }
 }
