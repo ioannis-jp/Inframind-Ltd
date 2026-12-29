@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-29T18:06:03.824645+00:00",
-  "cyprus_local_time": "2026-12-29T20:06:03+02:00",
+  "generated_at_utc": "2026-12-29T18:11:02.890027+00:00",
+  "cyprus_local_time": "2026-12-29T20:11:02+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 513,
-    "km": 8871.8,
-    "stops": 3147,
+    "trips": 503,
+    "km": 8727.8,
+    "stops": 3064,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 186,
-    "vehicles_estimate": 295,
+    "routes": 182,
+    "vehicles_estimate": 290,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 72362,
-    "window_end_cyprus_seconds": 93962
+    "window_start_cyprus_seconds": 72662,
+    "window_end_cyprus_seconds": 94262
   },
   "observed_last_6h": {
-    "trips": 2252,
-    "km": 40336.0,
-    "stops": 5076,
+    "trips": 2248,
+    "km": 40194.6,
+    "stops": 5064,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -39,21 +39,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 490,
-    "stop_arrivals_last_hour": 7598,
-    "stop_arrivals_vehicles_last_hour": 260,
+    "stop_arrivals_last_hour": 7536,
+    "stop_arrivals_vehicles_last_hour": 254,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-29T18:06:00.0814+00:00",
-    "last_probe_utc": "2026-12-29T18:05:01.090276+00:00",
-    "km_exact_trips": 2252,
+    "source_at": "2026-12-29T18:10:00.217454+00:00",
+    "last_probe_utc": "2026-12-29T18:09:01.004299+00:00",
+    "km_exact_trips": 2248,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 496,
+    "vehicles": 494,
     "probes": 73,
-    "last_probe_utc": "2026-12-29T18:06:02.875781+00:00"
+    "last_probe_utc": "2026-12-29T18:11:02.094918+00:00"
   }
 }
