@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-29T02:11:00.045512+00:00",
-  "cyprus_local_time": "2026-12-29T04:11:00+02:00",
+  "generated_at_utc": "2026-12-29T02:16:01.413364+00:00",
+  "cyprus_local_time": "2026-12-29T04:16:01+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1791,
-    "km": 37591.3,
+    "trips": 1830,
+    "km": 38499.2,
     "stops": 5208,
     "operators": 7,
     "operators_list": [
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 501,
-    "vehicles_estimate": 584,
+    "routes": 502,
+    "vehicles_estimate": 588,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 15059,
-    "window_end_cyprus_seconds": 36659
+    "window_start_cyprus_seconds": 15360,
+    "window_end_cyprus_seconds": 36960
   },
   "observed_last_6h": {
-    "trips": 215,
-    "km": 4464.4,
-    "stops": 1436,
+    "trips": 200,
+    "km": 4201.5,
+    "stops": 1373,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,22 +38,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 101,
-    "stop_arrivals_last_hour": 32,
-    "stop_arrivals_vehicles_last_hour": 5,
+    "vehicles_in_motion": 94,
+    "stop_arrivals_last_hour": 54,
+    "stop_arrivals_vehicles_last_hour": 6,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-29T02:10:00.237715+00:00",
-    "last_probe_utc": "2026-12-29T02:09:00.493815+00:00",
-    "km_exact_trips": 215,
+    "source_at": "2026-12-29T02:16:00.082863+00:00",
+    "last_probe_utc": "2026-12-29T02:15:00.827491+00:00",
+    "km_exact_trips": 200,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 113,
-    "probes": 73,
-    "last_probe_utc": "2026-12-29T02:10:59.567237+00:00"
+    "probes": 74,
+    "last_probe_utc": "2026-12-29T02:16:00.605663+00:00"
   }
 }
