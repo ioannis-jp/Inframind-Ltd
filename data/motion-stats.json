@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-29T09:56:01.616454+00:00",
-  "cyprus_local_time": "2026-12-29T11:56:01+02:00",
+  "generated_at_utc": "2026-12-29T10:01:05.079694+00:00",
+  "cyprus_local_time": "2026-12-29T12:01:05+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 2183,
-    "km": 45090.1,
-    "stops": 5223,
+    "trips": 2174,
+    "km": 45092.2,
+    "stops": 5204,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 494,
-    "vehicles_estimate": 616,
+    "routes": 490,
+    "vehicles_estimate": 618,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 42960,
-    "window_end_cyprus_seconds": 64560
+    "window_start_cyprus_seconds": 43264,
+    "window_end_cyprus_seconds": 64864
   },
   "observed_last_6h": {
-    "trips": 2299,
-    "km": 40309.7,
-    "stops": 5142,
+    "trips": 2298,
+    "km": 40456.1,
+    "stops": 5141,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 447,
-    "stop_arrivals_last_hour": 8413,
+    "vehicles_in_motion": 448,
+    "stop_arrivals_last_hour": 8586,
     "stop_arrivals_vehicles_last_hour": 375,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-29T09:56:00.121602+00:00",
-    "last_probe_utc": "2026-12-29T09:55:01.151743+00:00",
-    "km_exact_trips": 2299,
+    "source_at": "2026-12-29T10:00:00.134651+00:00",
+    "last_probe_utc": "2026-12-29T09:59:00.934323+00:00",
+    "km_exact_trips": 2298,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 446,
+    "vehicles": 448,
     "probes": 73,
-    "last_probe_utc": "2026-12-29T09:56:00.819430+00:00"
+    "last_probe_utc": "2026-12-29T10:01:03.994965+00:00"
   }
 }
