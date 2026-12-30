@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-30T08:56:04.539883+00:00",
-  "cyprus_local_time": "2026-12-30T10:56:04+02:00",
+  "generated_at_utc": "2026-12-30T09:01:05.639145+00:00",
+  "cyprus_local_time": "2026-12-30T11:01:05+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 2197,
-    "km": 45488.4,
+    "trips": 2189,
+    "km": 45044.5,
     "stops": 5234,
     "operators": 7,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 507,
-    "vehicles_estimate": 617,
+    "routes": 506,
+    "vehicles_estimate": 620,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 39363,
-    "window_end_cyprus_seconds": 60963
+    "window_start_cyprus_seconds": 39664,
+    "window_end_cyprus_seconds": 61264
   },
   "observed_last_6h": {
-    "trips": 2073,
-    "km": 36878.7,
+    "trips": 2090,
+    "km": 37200.9,
     "stops": 5140,
     "operators": 7,
     "operators_list": [
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 440,
-    "stop_arrivals_last_hour": 7980,
-    "stop_arrivals_vehicles_last_hour": 356,
+    "vehicles_in_motion": 442,
+    "stop_arrivals_last_hour": 7930,
+    "stop_arrivals_vehicles_last_hour": 357,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-30T08:56:00.084541+00:00",
-    "last_probe_utc": "2026-12-30T08:55:00.683526+00:00",
-    "km_exact_trips": 2073,
+    "source_at": "2026-12-30T09:00:00.373233+00:00",
+    "last_probe_utc": "2026-12-30T08:59:00.813853+00:00",
+    "km_exact_trips": 2090,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 442,
-    "probes": 73,
-    "last_probe_utc": "2026-12-30T08:56:03.696522+00:00"
+    "vehicles": 444,
+    "probes": 72,
+    "last_probe_utc": "2026-12-30T09:01:04.780015+00:00"
   }
 }
