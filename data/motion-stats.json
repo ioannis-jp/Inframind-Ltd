@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-30T22:46:24.291874+00:00",
-  "cyprus_local_time": "2026-12-31T00:46:24+02:00",
+  "generated_at_utc": "2026-12-30T22:51:02.872510+00:00",
+  "cyprus_local_time": "2026-12-31T00:51:02+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 590,
-    "km": 12863.6,
-    "stops": 4481,
+    "trips": 606,
+    "km": 13101.4,
+    "stops": 4518,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 328,
-    "vehicles_estimate": 523,
+    "routes": 334,
+    "vehicles_estimate": 516,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 2783,
-    "window_end_cyprus_seconds": 24383
+    "window_start_cyprus_seconds": 3062,
+    "window_end_cyprus_seconds": 24662
   },
   "observed_last_6h": {
-    "trips": 1050,
-    "km": 21504.3,
-    "stops": 3841,
+    "trips": 1034,
+    "km": 20984.2,
+    "stops": 3827,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 289,
-    "stop_arrivals_last_hour": 1064,
+    "vehicles_in_motion": 285,
+    "stop_arrivals_last_hour": 1005,
     "stop_arrivals_vehicles_last_hour": 34,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-30T22:46:00.094022+00:00",
-    "last_probe_utc": "2026-12-30T22:45:01.761499+00:00",
-    "km_exact_trips": 1050,
+    "source_at": "2026-12-30T22:50:00.133763+00:00",
+    "last_probe_utc": "2026-12-30T22:49:00.667772+00:00",
+    "km_exact_trips": 1034,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 290,
-    "probes": 73,
-    "last_probe_utc": "2026-12-30T22:46:23.254880+00:00"
+    "probes": 74,
+    "last_probe_utc": "2026-12-30T22:51:02.043286+00:00"
   }
 }
