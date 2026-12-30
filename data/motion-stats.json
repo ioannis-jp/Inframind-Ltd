@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-30T00:36:01.371251+00:00",
-  "cyprus_local_time": "2026-12-30T02:36:01+02:00",
+  "generated_at_utc": "2026-12-30T00:41:02.358594+00:00",
+  "cyprus_local_time": "2026-12-30T02:41:02+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1254,
-    "km": 26911.6,
-    "stops": 5080,
+    "trips": 1284,
+    "km": 27429.1,
+    "stops": 5083,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 461,
-    "vehicles_estimate": 573,
+    "routes": 465,
+    "vehicles_estimate": 584,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 9360,
-    "window_end_cyprus_seconds": 30960
+    "window_start_cyprus_seconds": 9661,
+    "window_end_cyprus_seconds": 31261
   },
   "observed_last_6h": {
-    "trips": 530,
-    "km": 10595.3,
-    "stops": 2856,
+    "trips": 513,
+    "km": 10243.5,
+    "stops": 2800,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,22 +38,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 196,
-    "stop_arrivals_last_hour": 14,
+    "vehicles_in_motion": 192,
+    "stop_arrivals_last_hour": 8,
     "stop_arrivals_vehicles_last_hour": 1,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-30T00:36:00.11349+00:00",
-    "last_probe_utc": "2026-12-30T00:35:00.946676+00:00",
-    "km_exact_trips": 530,
+    "source_at": "2026-12-30T00:40:00.182647+00:00",
+    "last_probe_utc": "2026-12-30T00:39:00.625831+00:00",
+    "km_exact_trips": 513,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 209,
+    "vehicles": 203,
     "probes": 74,
-    "last_probe_utc": "2026-12-30T00:36:00.719103+00:00"
+    "last_probe_utc": "2026-12-30T00:41:01.554716+00:00"
   }
 }
