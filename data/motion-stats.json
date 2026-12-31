@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-31T06:01:02.348794+00:00",
-  "cyprus_local_time": "2026-12-31T08:01:02+02:00",
+  "generated_at_utc": "2026-12-31T06:06:00.453350+00:00",
+  "cyprus_local_time": "2026-12-31T08:06:00+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
     "trips": 2047,
-    "km": 41462.9,
-    "stops": 5095,
+    "km": 41481.4,
+    "stops": 5102,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -19,16 +19,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 445,
-    "vehicles_estimate": 542,
+    "vehicles_estimate": 540,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 28861,
-    "window_end_cyprus_seconds": 50461
+    "window_start_cyprus_seconds": 29159,
+    "window_end_cyprus_seconds": 50759
   },
   "observed_last_6h": {
-    "trips": 1083,
-    "km": 17132.5,
-    "stops": 4733,
+    "trips": 1121,
+    "km": 17615.3,
+    "stops": 4761,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 376,
-    "stop_arrivals_last_hour": 9413,
-    "stop_arrivals_vehicles_last_hour": 358,
+    "vehicles_in_motion": 378,
+    "stop_arrivals_last_hour": 9374,
+    "stop_arrivals_vehicles_last_hour": 356,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-31T06:00:00.399018+00:00",
-    "last_probe_utc": "2026-12-31T05:59:01.061039+00:00",
-    "km_exact_trips": 1077,
+    "source_at": "2026-12-31T06:04:00.12873+00:00",
+    "last_probe_utc": "2026-12-31T06:03:00.685017+00:00",
+    "km_exact_trips": 1115,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 6
   },
   "control": {
-    "vehicles": 379,
+    "vehicles": 386,
     "probes": 73,
-    "last_probe_utc": "2026-12-31T06:01:01.373513+00:00"
+    "last_probe_utc": "2026-12-31T06:05:59.621479+00:00"
   }
 }
