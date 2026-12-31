@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-31T02:11:02.914491+00:00",
-  "cyprus_local_time": "2026-12-31T04:11:02+02:00",
+  "generated_at_utc": "2026-12-31T02:16:14.376948+00:00",
+  "cyprus_local_time": "2026-12-31T04:16:14+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1791,
-    "km": 37583.7,
+    "trips": 1830,
+    "km": 38491.6,
     "stops": 5207,
     "operators": 7,
     "operators_list": [
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 501,
-    "vehicles_estimate": 585,
+    "routes": 502,
+    "vehicles_estimate": 587,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 15062,
-    "window_end_cyprus_seconds": 36662
+    "window_start_cyprus_seconds": 15373,
+    "window_end_cyprus_seconds": 36973
   },
   "observed_last_6h": {
-    "trips": 221,
-    "km": 4344.1,
-    "stops": 1450,
+    "trips": 211,
+    "km": 4188.7,
+    "stops": 1375,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,22 +38,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 102,
-    "stop_arrivals_last_hour": 16,
-    "stop_arrivals_vehicles_last_hour": 4,
+    "vehicles_in_motion": 98,
+    "stop_arrivals_last_hour": 39,
+    "stop_arrivals_vehicles_last_hour": 6,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 359,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-31T02:10:00.265903+00:00",
-    "last_probe_utc": "2026-12-31T02:09:00.746212+00:00",
-    "km_exact_trips": 221,
+    "source_at": "2026-12-31T02:16:00.086917+00:00",
+    "last_probe_utc": "2026-12-31T02:15:01.322405+00:00",
+    "km_exact_trips": 211,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 112,
+    "vehicles": 107,
     "probes": 73,
-    "last_probe_utc": "2026-12-31T02:11:02.152030+00:00"
+    "last_probe_utc": "2026-12-31T02:16:13.578965+00:00"
   }
 }
