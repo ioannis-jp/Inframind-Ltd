@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-31T14:41:02.999316+00:00",
-  "cyprus_local_time": "2026-12-31T16:41:02+02:00",
+  "generated_at_utc": "2026-12-31T14:46:22.319444+00:00",
+  "cyprus_local_time": "2026-12-31T16:46:22+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1380,
-    "km": 26514.7,
-    "stops": 4519,
+    "trips": 1349,
+    "km": 26004.0,
+    "stops": 4446,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,16 +18,16 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 341,
+    "routes": 335,
     "vehicles_estimate": 477,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 60062,
-    "window_end_cyprus_seconds": 81662
+    "window_start_cyprus_seconds": 60381,
+    "window_end_cyprus_seconds": 81981
   },
   "observed_last_6h": {
-    "trips": 2400,
-    "km": 41953.7,
+    "trips": 2397,
+    "km": 42069.9,
     "stops": 5109,
     "operators": 7,
     "operators_list": [
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 531,
-    "stop_arrivals_last_hour": 9759,
-    "stop_arrivals_vehicles_last_hour": 385,
+    "vehicles_in_motion": 530,
+    "stop_arrivals_last_hour": 9669,
+    "stop_arrivals_vehicles_last_hour": 375,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-31T14:40:00.177334+00:00",
-    "last_probe_utc": "2026-12-31T14:39:00.814915+00:00",
-    "km_exact_trips": 2400,
+    "source_at": "2026-12-31T14:46:00.139575+00:00",
+    "last_probe_utc": "2026-12-31T14:45:02.24864+00:00",
+    "km_exact_trips": 2397,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 532,
-    "probes": 74,
-    "last_probe_utc": "2026-12-31T14:41:02.006710+00:00"
+    "vehicles": 531,
+    "probes": 73,
+    "last_probe_utc": "2026-12-31T14:46:21.229671+00:00"
   }
 }
