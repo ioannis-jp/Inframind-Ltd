@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-31T14:46:22.319444+00:00",
-  "cyprus_local_time": "2026-12-31T16:46:22+02:00",
+  "generated_at_utc": "2026-12-31T14:51:01.543858+00:00",
+  "cyprus_local_time": "2026-12-31T16:51:01+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1349,
-    "km": 26004.0,
-    "stops": 4446,
+    "trips": 1334,
+    "km": 25804.3,
+    "stops": 4443,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,17 +18,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 335,
-    "vehicles_estimate": 477,
+    "routes": 333,
+    "vehicles_estimate": 482,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 60381,
-    "window_end_cyprus_seconds": 81981
+    "window_start_cyprus_seconds": 60660,
+    "window_end_cyprus_seconds": 82260
   },
   "observed_last_6h": {
-    "trips": 2397,
-    "km": 42069.9,
-    "stops": 5109,
+    "trips": 2390,
+    "km": 42173.9,
+    "stops": 5113,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -40,21 +40,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 530,
-    "stop_arrivals_last_hour": 9669,
-    "stop_arrivals_vehicles_last_hour": 375,
+    "stop_arrivals_last_hour": 9623,
+    "stop_arrivals_vehicles_last_hour": 380,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-31T14:46:00.139575+00:00",
-    "last_probe_utc": "2026-12-31T14:45:02.24864+00:00",
-    "km_exact_trips": 2397,
+    "source_at": "2026-12-31T14:50:00.193219+00:00",
+    "last_probe_utc": "2026-12-31T14:49:00.856208+00:00",
+    "km_exact_trips": 2390,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 531,
-    "probes": 73,
-    "last_probe_utc": "2026-12-31T14:46:21.229671+00:00"
+    "probes": 74,
+    "last_probe_utc": "2026-12-31T14:51:00.776152+00:00"
   }
 }
