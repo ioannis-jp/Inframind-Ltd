@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-31T05:06:19.621998+00:00",
-  "cyprus_local_time": "2026-12-31T07:06:19+02:00",
+  "generated_at_utc": "2026-12-31T05:11:02.154689+00:00",
+  "cyprus_local_time": "2026-12-31T07:11:02+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 2092,
-    "km": 42780.9,
+    "trips": 2086,
+    "km": 42656.5,
     "stops": 5138,
     "operators": 7,
     "operators_list": [
@@ -19,16 +19,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 461,
-    "vehicles_estimate": 581,
+    "vehicles_estimate": 586,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 25578,
-    "window_end_cyprus_seconds": 47178
+    "window_start_cyprus_seconds": 25861,
+    "window_end_cyprus_seconds": 47461
   },
   "observed_last_6h": {
-    "trips": 760,
-    "km": 10876.1,
-    "stops": 4307,
+    "trips": 781,
+    "km": 11312.9,
+    "stops": 4351,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 340,
-    "stop_arrivals_last_hour": 9731,
-    "stop_arrivals_vehicles_last_hour": 327,
+    "vehicles_in_motion": 345,
+    "stop_arrivals_last_hour": 9730,
+    "stop_arrivals_vehicles_last_hour": 330,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 359,
     "valid_probe_count": 358,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-31T05:06:00.122507+00:00",
-    "last_probe_utc": "2026-12-31T05:05:01.841622+00:00",
-    "km_exact_trips": 748,
+    "source_at": "2026-12-31T05:10:00.158356+00:00",
+    "last_probe_utc": "2026-12-31T05:09:00.961738+00:00",
+    "km_exact_trips": 769,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 12
   },
   "control": {
-    "vehicles": 347,
+    "vehicles": 349,
     "probes": 73,
-    "last_probe_utc": "2026-12-31T05:06:18.762569+00:00"
+    "last_probe_utc": "2026-12-31T05:11:01.348209+00:00"
   }
 }
