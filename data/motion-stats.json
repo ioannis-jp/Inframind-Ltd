@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2026-12-31T15:36:00.029766+00:00",
-  "cyprus_local_time": "2026-12-31T17:36:00+02:00",
+  "generated_at_utc": "2026-12-31T15:40:58.915241+00:00",
+  "cyprus_local_time": "2026-12-31T17:40:58+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1113,
-    "km": 21061.6,
-    "stops": 4227,
+    "trips": 1088,
+    "km": 20615.0,
+    "stops": 4209,
     "operators": 7,
     "operators_list": [
       "INTERCITY",
@@ -18,16 +18,16 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 297,
-    "vehicles_estimate": 444,
+    "routes": 295,
+    "vehicles_estimate": 435,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 63359,
-    "window_end_cyprus_seconds": 84959
+    "window_start_cyprus_seconds": 63658,
+    "window_end_cyprus_seconds": 85258
   },
   "observed_last_6h": {
-    "trips": 2397,
-    "km": 42546.7,
+    "trips": 2393,
+    "km": 42627.7,
     "stops": 5115,
     "operators": 7,
     "operators_list": [
@@ -39,22 +39,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 526,
-    "stop_arrivals_last_hour": 8869,
-    "stop_arrivals_vehicles_last_hour": 361,
+    "vehicles_in_motion": 525,
+    "stop_arrivals_last_hour": 8777,
+    "stop_arrivals_vehicles_last_hour": 355,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2026-12-31T15:34:00.073547+00:00",
-    "last_probe_utc": "2026-12-31T15:33:00.893674+00:00",
-    "km_exact_trips": 2397,
+    "source_at": "2026-12-31T15:40:00.226246+00:00",
+    "last_probe_utc": "2026-12-31T15:39:01.021194+00:00",
+    "km_exact_trips": 2393,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 527,
-    "probes": 73,
-    "last_probe_utc": "2026-12-31T15:35:59.311645+00:00"
+    "probes": 74,
+    "last_probe_utc": "2026-12-31T15:40:58.033040+00:00"
   }
 }
