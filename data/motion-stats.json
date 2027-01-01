@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-01T01:30:57.506871+00:00",
-  "cyprus_local_time": "2027-01-01T03:30:57+02:00",
+  "generated_at_utc": "2027-01-01T01:36:07.798258+00:00",
+  "cyprus_local_time": "2027-01-01T03:36:07+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1057,
-    "km": 21857.0,
+    "trips": 1070,
+    "km": 22186.9,
     "stops": 4924,
     "operators": 6,
     "operators_list": [
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 406,
-    "vehicles_estimate": 431,
+    "routes": 407,
+    "vehicles_estimate": 436,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 12656,
-    "window_end_cyprus_seconds": 34256
+    "window_start_cyprus_seconds": 12967,
+    "window_end_cyprus_seconds": 34567
   },
   "observed_last_6h": {
-    "trips": 274,
-    "km": 5554.3,
-    "stops": 1885,
+    "trips": 262,
+    "km": 5370.8,
+    "stops": 1737,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 131,
+    "vehicles_in_motion": 129,
     "stop_arrivals_last_hour": 5,
     "stop_arrivals_vehicles_last_hour": 5,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-01T01:30:00.388953+00:00",
-    "last_probe_utc": "2027-01-01T01:29:00.695875+00:00",
-    "km_exact_trips": 274,
+    "source_at": "2027-01-01T01:36:00.100549+00:00",
+    "last_probe_utc": "2027-01-01T01:35:00.809996+00:00",
+    "km_exact_trips": 262,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 145,
-    "probes": 74,
-    "last_probe_utc": "2027-01-01T01:30:56.775998+00:00"
+    "vehicles": 137,
+    "probes": 73,
+    "last_probe_utc": "2027-01-01T01:36:07.098458+00:00"
   }
 }
