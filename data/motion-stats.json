@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-01T15:05:56.221611+00:00",
-  "cyprus_local_time": "2027-01-01T17:05:56+02:00",
+  "generated_at_utc": "2027-01-01T15:11:04.547419+00:00",
+  "cyprus_local_time": "2027-01-01T17:11:04+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 850,
-    "km": 16977.5,
-    "stops": 3626,
+    "trips": 845,
+    "km": 16876.4,
+    "stops": 3624,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 234,
-    "vehicles_estimate": 309,
+    "routes": 231,
+    "vehicles_estimate": 311,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 61555,
-    "window_end_cyprus_seconds": 83155
+    "window_start_cyprus_seconds": 61863,
+    "window_end_cyprus_seconds": 83463
   },
   "observed_last_6h": {
-    "trips": 1411,
-    "km": 25412.5,
-    "stops": 4393,
+    "trips": 1403,
+    "km": 25446.8,
+    "stops": 4405,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,21 +38,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 320,
-    "stop_arrivals_last_hour": 6250,
-    "stop_arrivals_vehicles_last_hour": 248,
+    "stop_arrivals_last_hour": 6208,
+    "stop_arrivals_vehicles_last_hour": 247,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-01T15:04:00.175979+00:00",
-    "last_probe_utc": "2027-01-01T15:03:00.79379+00:00",
-    "km_exact_trips": 1411,
+    "source_at": "2027-01-01T15:10:00.188232+00:00",
+    "last_probe_utc": "2027-01-01T15:09:00.92592+00:00",
+    "km_exact_trips": 1403,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
     "vehicles": 320,
-    "probes": 74,
-    "last_probe_utc": "2027-01-01T15:05:55.465623+00:00"
+    "probes": 73,
+    "last_probe_utc": "2027-01-01T15:11:03.562602+00:00"
   }
 }
