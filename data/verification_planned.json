@@ -1,27 +1,26 @@
 {
  "schema": "v2.0-verification-planned",
  "history_note": "History reset 2026-08-24. Pre-fix data (GTFS static frozen 2026-06-02..2026-08-07, planned figures understated) archived in data/archive/pre-fix/. Not comparable with v2.0 entries.",
- "verified_at_utc": "2026-12-31T21:57:50.914413+00:00",
- "date": "2026-12-31",
- "trips_count": 5600,
- "operators_count": 7,
+ "verified_at_utc": "2027-01-01T02:53:39.401724+00:00",
+ "date": "2027-01-01",
+ "trips_count": 4124,
+ "operators_count": 6,
  "operators_list": [
   "INTERCITY",
   "LPT",
   "NPT",
-  "PAME",
   "ΕΜΕΛ",
   "ΟΣΕΑ",
   "ΟΣΥΠΑ"
  ],
- "km_raw_haversine": 114275.7,
- "km_corrected_road_estimate": 122275.0,
- "km_published": 122275.0,
+ "km_raw_haversine": 85802.6,
+ "km_corrected_road_estimate": 91808.8,
+ "km_published": 91808.8,
  "haversine_to_road_factor": 1.07,
- "baseline_km_median_last7": 74867.6,
+ "baseline_km_median_last7": 114275.7,
  "baseline_sample_size": 7,
  "issues": [
-  "DELTA_VS_BASELINE>20%:today=114276_baseline=74868"
+  "DELTA_VS_BASELINE>20%:today=85803_baseline=114276"
  ],
  "corrections_applied": [
   "haversine_to_road×1.07"
