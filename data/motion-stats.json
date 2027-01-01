@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-01T13:25:57.493579+00:00",
-  "cyprus_local_time": "2027-01-01T15:25:57+02:00",
+  "generated_at_utc": "2027-01-01T13:30:57.268982+00:00",
+  "cyprus_local_time": "2027-01-01T15:30:57+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1114,
-    "km": 23277.8,
-    "stops": 4229,
+    "trips": 1088,
+    "km": 22520.9,
+    "stops": 4119,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 304,
-    "vehicles_estimate": 359,
+    "routes": 296,
+    "vehicles_estimate": 356,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 55556,
-    "window_end_cyprus_seconds": 77156
+    "window_start_cyprus_seconds": 55856,
+    "window_end_cyprus_seconds": 77456
   },
   "observed_last_6h": {
-    "trips": 1391,
-    "km": 24418.1,
-    "stops": 4269,
+    "trips": 1385,
+    "km": 24390.4,
+    "stops": 4263,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -38,21 +38,21 @@
       "ΟΣΥΠΑ"
     ],
     "vehicles_in_motion": 299,
-    "stop_arrivals_last_hour": 5837,
-    "stop_arrivals_vehicles_last_hour": 252,
+    "stop_arrivals_last_hour": 5809,
+    "stop_arrivals_vehicles_last_hour": 250,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-01T13:24:00.190029+00:00",
-    "last_probe_utc": "2027-01-01T13:23:00.822892+00:00",
-    "km_exact_trips": 1391,
+    "source_at": "2027-01-01T13:30:00.418379+00:00",
+    "last_probe_utc": "2027-01-01T13:29:00.795027+00:00",
+    "km_exact_trips": 1385,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 302,
+    "vehicles": 303,
     "probes": 74,
-    "last_probe_utc": "2027-01-01T13:25:56.761676+00:00"
+    "last_probe_utc": "2027-01-01T13:30:56.427915+00:00"
   }
 }
