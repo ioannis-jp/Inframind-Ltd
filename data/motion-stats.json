@@ -1,13 +1,13 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-01T00:15:59.024091+00:00",
-  "cyprus_local_time": "2027-01-01T02:15:59+02:00",
+  "generated_at_utc": "2027-01-01T00:20:57.460571+00:00",
+  "cyprus_local_time": "2027-01-01T02:20:57+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 699,
-    "km": 14612.9,
-    "stops": 4582,
+    "trips": 719,
+    "km": 14911.5,
+    "stops": 4596,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -17,17 +17,17 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 349,
-    "vehicles_estimate": 393,
+    "routes": 353,
+    "vehicles_estimate": 399,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 8158,
-    "window_end_cyprus_seconds": 29758
+    "window_start_cyprus_seconds": 8456,
+    "window_end_cyprus_seconds": 30056
   },
   "observed_last_6h": {
-    "trips": 556,
-    "km": 11679.7,
-    "stops": 3075,
+    "trips": 522,
+    "km": 10909.2,
+    "stops": 2973,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 214,
-    "stop_arrivals_last_hour": 122,
+    "vehicles_in_motion": 206,
+    "stop_arrivals_last_hour": 93,
     "stop_arrivals_vehicles_last_hour": 7,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-01T00:14:00.144079+00:00",
-    "last_probe_utc": "2027-01-01T00:13:00.679066+00:00",
-    "km_exact_trips": 556,
+    "source_at": "2027-01-01T00:20:00.224716+00:00",
+    "last_probe_utc": "2027-01-01T00:19:00.65191+00:00",
+    "km_exact_trips": 522,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 219,
+    "vehicles": 216,
     "probes": 74,
-    "last_probe_utc": "2027-01-01T00:15:58.100529+00:00"
+    "last_probe_utc": "2027-01-01T00:20:56.758223+00:00"
   }
 }
