@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-02T04:20:59.241622+00:00",
-  "cyprus_local_time": "2027-01-02T06:20:59+02:00",
+  "generated_at_utc": "2027-01-02T04:25:58.235363+00:00",
+  "cyprus_local_time": "2027-01-02T06:25:58+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1453,
-    "km": 30979.4,
+    "trips": 1461,
+    "km": 31096.7,
     "stops": 4986,
     "operators": 6,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 401,
-    "vehicles_estimate": 399,
+    "vehicles_estimate": 400,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 22858,
-    "window_end_cyprus_seconds": 44458
+    "window_start_cyprus_seconds": 23157,
+    "window_end_cyprus_seconds": 44757
   },
   "observed_last_6h": {
-    "trips": 188,
-    "km": 2035.4,
-    "stops": 1831,
+    "trips": 198,
+    "km": 2208.6,
+    "stops": 1908,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 123,
-    "stop_arrivals_last_hour": 2644,
-    "stop_arrivals_vehicles_last_hour": 107,
+    "vehicles_in_motion": 128,
+    "stop_arrivals_last_hour": 2827,
+    "stop_arrivals_vehicles_last_hour": 112,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-02T04:20:00.224492+00:00",
-    "last_probe_utc": "2027-01-02T04:19:00.639787+00:00",
-    "km_exact_trips": 175,
+    "source_at": "2027-01-02T04:24:00.104638+00:00",
+    "last_probe_utc": "2027-01-02T04:23:00.84601+00:00",
+    "km_exact_trips": 185,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 13
   },
   "control": {
-    "vehicles": 130,
-    "probes": 73,
-    "last_probe_utc": "2027-01-02T04:20:58.556807+00:00"
+    "vehicles": 134,
+    "probes": 72,
+    "last_probe_utc": "2027-01-02T04:25:57.517119+00:00"
   }
 }
