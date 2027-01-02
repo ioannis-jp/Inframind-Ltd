@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-02T10:20:55.844531+00:00",
-  "cyprus_local_time": "2027-01-02T12:20:55+02:00",
+  "generated_at_utc": "2027-01-02T10:25:59.762743+00:00",
+  "cyprus_local_time": "2027-01-02T12:25:59+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1451,
-    "km": 32033.9,
+    "trips": 1445,
+    "km": 31936.1,
     "stops": 4860,
     "operators": 6,
     "operators_list": [
@@ -17,16 +17,16 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "routes": 390,
-    "vehicles_estimate": 390,
+    "routes": 389,
+    "vehicles_estimate": 388,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 44455,
-    "window_end_cyprus_seconds": 66055
+    "window_start_cyprus_seconds": 44758,
+    "window_end_cyprus_seconds": 66358
   },
   "observed_last_6h": {
-    "trips": 1520,
-    "km": 28171.7,
+    "trips": 1531,
+    "km": 28304.4,
     "stops": 4848,
     "operators": 6,
     "operators_list": [
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 294,
-    "stop_arrivals_last_hour": 6213,
-    "stop_arrivals_vehicles_last_hour": 258,
+    "vehicles_in_motion": 299,
+    "stop_arrivals_last_hour": 6241,
+    "stop_arrivals_vehicles_last_hour": 262,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 360,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-02T10:20:00.20357+00:00",
-    "last_probe_utc": "2027-01-02T10:19:00.991679+00:00",
-    "km_exact_trips": 1520,
+    "source_at": "2027-01-02T10:24:00.258671+00:00",
+    "last_probe_utc": "2027-01-02T10:23:00.68822+00:00",
+    "km_exact_trips": 1531,
     "km_estimated_trips": 0,
     "km_unmatched_trips": 0
   },
   "control": {
-    "vehicles": 299,
-    "probes": 74,
-    "last_probe_utc": "2027-01-02T10:20:55.122221+00:00"
+    "vehicles": 301,
+    "probes": 73,
+    "last_probe_utc": "2027-01-02T10:25:58.825651+00:00"
   }
 }
