@@ -68,15 +68,15 @@
    "refreshed_utc": "2027-01-02T03:40:56+00:00"
   },
   "11": {
-   "local_feed_version": "PAME_EXPRESS20270101052808",
+   "local_feed_version": "PAME_EXPRESS20270102052343",
    "local_feed_date": "20270104",
-   "last_probe_utc": "2027-01-01T03:45:59+00:00",
+   "last_probe_utc": "2027-01-02T05:40:55+00:00",
    "strong_validators": false,
-   "last_get_utc": "2027-01-01T03:45:59+00:00",
+   "last_get_utc": "2027-01-02T05:40:55+00:00",
    "validators": {
-    "length": "18184"
+    "length": "18183"
    },
-   "refreshed_utc": "2027-01-01T03:45:59+00:00"
+   "refreshed_utc": "2027-01-02T05:40:55+00:00"
   }
  },
  "days": {
@@ -1415,25 +1415,17 @@
     "last_result": "new build",
     "new_seen_utc": "2027-01-02T03:40:56+00:00",
     "feed_version": "LPT20270102052343"
+   },
+   "11": {
+    "probes": 1,
+    "first_probe_utc": "2027-01-02T05:40:55+00:00",
+    "last_old_utc": "2027-01-02T05:40:55+00:00",
+    "old_feed_version": "PAME_EXPRESS20270102052343",
+    "last_result": "new build"
    }
   }
  },
  "log": [
-  {
-   "ts_utc": "2026-12-27T03:01:10+00:00",
-   "ag": "9",
-   "local_feed_version": "NPT20261226063439",
-   "head_status": 200,
-   "head": {
-    "length": "7460216"
-   },
-   "remote_feed_version": "NPT20261226063439",
-   "remote_feed_date": "20261226",
-   "get": {
-    "length": "7460216"
-   },
-   "result": "same build"
-  },
   {
    "ts_utc": "2026-12-27T03:01:10+00:00",
    "ag": "10",
@@ -9048,8 +9040,23 @@
     "length": "1886009"
    },
    "result": "new build"
+  },
+  {
+   "ts_utc": "2027-01-02T05:40:55+00:00",
+   "ag": "11",
+   "local_feed_version": "PAME_EXPRESS20270101052808",
+   "head_status": 200,
+   "head": {
+    "length": "18183"
+   },
+   "remote_feed_version": "PAME_EXPRESS20270102052343",
+   "remote_feed_date": "20270104",
+   "get": {
+    "length": "18183"
+   },
+   "result": "new build"
   }
  ],
  "note": "Every probe of the MOTION open-data portal for the daily GTFS static bundles. days[YYYY-MM-DD][agency].new_seen_utc = first probe that found that day's build; last_old_utc = last probe that still found the previous build. The build appeared between the two (UTC).",
- "updated_utc": "2027-01-02T03:41:07.889617+00:00"
+ "updated_utc": "2027-01-02T05:40:56.600533+00:00"
 }
