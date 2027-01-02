@@ -1,12 +1,12 @@
 {
   "schema": "v3.0-dual-window",
-  "generated_at_utc": "2027-01-02T04:00:58.108203+00:00",
-  "cyprus_local_time": "2027-01-02T06:00:58+02:00",
+  "generated_at_utc": "2027-01-02T04:05:56.115388+00:00",
+  "cyprus_local_time": "2027-01-02T06:05:56+02:00",
   "window_hours": 6,
   "rt_degraded": false,
   "planned_next_6h": {
-    "trips": 1445,
-    "km": 31146.0,
+    "trips": 1448,
+    "km": 31170.1,
     "stops": 4989,
     "operators": 6,
     "operators_list": [
@@ -18,16 +18,16 @@
       "ΟΣΥΠΑ"
     ],
     "routes": 405,
-    "vehicles_estimate": 405,
+    "vehicles_estimate": 400,
     "fleet_capacity": 731,
     "source": "GTFS static · MOTION ITS",
-    "window_start_cyprus_seconds": 21657,
-    "window_end_cyprus_seconds": 43257
+    "window_start_cyprus_seconds": 21955,
+    "window_end_cyprus_seconds": 43555
   },
   "observed_last_6h": {
-    "trips": 145,
-    "km": 1327.6,
-    "stops": 1436,
+    "trips": 158,
+    "km": 1445.3,
+    "stops": 1487,
     "operators": 6,
     "operators_list": [
       "INTERCITY",
@@ -37,22 +37,22 @@
       "ΟΣΕΑ",
       "ΟΣΥΠΑ"
     ],
-    "vehicles_in_motion": 99,
-    "stop_arrivals_last_hour": 1603,
-    "stop_arrivals_vehicles_last_hour": 72,
+    "vehicles_in_motion": 102,
+    "stop_arrivals_last_hour": 1770,
+    "stop_arrivals_vehicles_last_hour": 78,
     "source": "Threesixty PM · GTFS-RT MOTION ITS",
     "probe_count": 360,
     "valid_probe_count": 359,
     "quality_rule": "Κ1",
-    "source_at": "2027-01-02T04:00:00.492561+00:00",
-    "last_probe_utc": "2027-01-02T03:59:00.658188+00:00",
-    "km_exact_trips": 122,
+    "source_at": "2027-01-02T04:04:00.11952+00:00",
+    "last_probe_utc": "2027-01-02T04:03:00.720563+00:00",
+    "km_exact_trips": 138,
     "km_estimated_trips": 0,
-    "km_unmatched_trips": 23
+    "km_unmatched_trips": 20
   },
   "control": {
-    "vehicles": 108,
-    "probes": 73,
-    "last_probe_utc": "2027-01-02T04:00:57.335250+00:00"
+    "vehicles": 113,
+    "probes": 72,
+    "last_probe_utc": "2027-01-02T04:05:55.491465+00:00"
   }
 }
